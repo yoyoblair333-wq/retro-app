@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+.pytest_cache/
+data/.verify_*
+scripts/run.local.json

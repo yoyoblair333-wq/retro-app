@@ -1,0 +1,172 @@
+{
+ "note": "Frozen before any run. Text is not stored; recompute with this script.",
+ "study": [
+  {
+   "id": "C01",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 2875,
+   "sha256": "4a2176b7ec0d3f78855e60d8b4a0ca8aa0f9c66407bb105d880d3cf28d4b2ab0",
+   "prompt_chars": 2874,
+   "fingerprint": "e53666ec"
+  },
+  {
+   "id": "C02",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 7812,
+   "sha256": "7886f2ae5f3f8c5e0c2f2f5e48798634e572da23b3d33a397323fce04b0c6a03",
+   "prompt_chars": 6000,
+   "fingerprint": "babe3479"
+  },
+  {
+   "id": "C03",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 7037,
+   "sha256": "ccaa132112e963bf965912c00db625d51bd8aeb769200ad9bbee536fb6573a16",
+   "prompt_chars": 6000,
+   "fingerprint": "aa4e10c9"
+  },
+  {
+   "id": "C04",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 5286,
+   "sha256": "ced8687a88aacf76389c8e11a65c7bb03de047daef78d384072bb2a63f741ac1",
+   "prompt_chars": 5281,
+   "fingerprint": "1d4db130"
+  },
+  {
+   "id": "C05",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 869,
+   "sha256": "4623ea3332499fc923d738f4540cc283477b21d2e161fc08654675dc03347200",
+   "prompt_chars": 868,
+   "fingerprint": "dfce2978"
+  },
+  {
+   "id": "C06",
+   "kind": "docs page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 2985,
+   "sha256": "e13ed6d05158c3c56c1199ffb43a335cb2f5c20db3ca95fc126baac386a10503",
+   "prompt_chars": 2984,
+   "fingerprint": "03d7c6b8"
+  },
+  {
+   "id": "C07",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx",
+   "pull_request": 309,
+   "http_status": 200,
+   "bytes": 16598,
+   "sha256": "5b30a143a6cc91a037789526e1b0b9e7a09b1d05c37de10f549ef6711e62b6b6",
+   "prompt_chars": 6000,
+   "fingerprint": "34ec5411"
+  },
+  {
+   "id": "C08",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx",
+   "pull_request": 273,
+   "http_status": 200,
+   "bytes": 1271,
+   "sha256": "012719d1af1495b4d0543d4b8da9864978593d686ed388f9099e1dbc3949b668",
+   "prompt_chars": 1271,
+   "fingerprint": "0eba0fd2"
+  },
+  {
+   "id": "C09",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx",
+   "pull_request": 705,
+   "http_status": 200,
+   "bytes": 1498,
+   "sha256": "e20275a64ed651d6364a5075825ed9f0da679b9276b5e2f21501ec89f0d1bde6",
+   "prompt_chars": 1491,
+   "fingerprint": "0d2adbb9"
+  },
+  {
+   "id": "C10",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx",
+   "pull_request": 1000,
+   "http_status": 200,
+   "bytes": 979,
+   "sha256": "ef44d04370c130ef44e2ee2be29f6cef37e709035d2bcd363fa125aa17986752",
+   "prompt_chars": 978,
+   "fingerprint": "8c7e560d"
+  },
+  {
+   "id": "C11",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx",
+   "pull_request": 329,
+   "http_status": 200,
+   "bytes": 1384,
+   "sha256": "842b658c3ea10c6f2f0157ad282d518fb799d8e082be5bea28c27b069abf1999",
+   "prompt_chars": 1379,
+   "fingerprint": "a5783094"
+  },
+  {
+   "id": "C12",
+   "kind": "pull request",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx",
+   "pull_request": 236,
+   "http_status": 200,
+   "bytes": 840,
+   "sha256": "83496087c161bc93a253e28cffd4444d726d5d81e3d879d0340830e6cbe6c1c9",
+   "prompt_chars": 839,
+   "fingerprint": "b2b270b5"
+  }
+ ],
+ "controls": [
+  {
+   "id": "X1",
+   "kind": "control: identical pair, first copy",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 7037,
+   "sha256": "ccaa132112e963bf965912c00db625d51bd8aeb769200ad9bbee536fb6573a16",
+   "prompt_chars": 6000,
+   "fingerprint": "aa4e10c9"
+  },
+  {
+   "id": "X2",
+   "kind": "control: identical pair, second copy",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/264e880c4b432e29166db62d8d6d6266b65ebfd5/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 7037,
+   "sha256": "ccaa132112e963bf965912c00db625d51bd8aeb769200ad9bbee536fb6573a16",
+   "prompt_chars": 6000,
+   "fingerprint": "aa4e10c9"
+  },
+  {
+   "id": "E0",
+   "kind": "control: empty page",
+   "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/contributors.cmdx",
+   "pull_request": null,
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "prompt_chars": 0,
+   "fingerprint": "811c9dc5"
+  }
+ ]
+}
