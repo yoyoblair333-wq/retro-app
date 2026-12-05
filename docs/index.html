@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro: retroactive funding, judged pair by pair</title>
+<meta name="description" content="Fund public contributions after the fact. Validators compare them two at a time against a written rubric, and the pool is paid on chain.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Retro</h1>
+    <p class="lede">Fund public work after it has shipped. Anyone nominates a contribution; GenLayer validators compare contributions two at a time against the round's rubric; the pool is paid in proportion to the results, on chain.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="bar">
+    <form id="contract-form" class="inline">
+      <label>Contract on studionet <input id="contract" placeholder="0x…" spellcheck="false" autocomplete="off"></label>
+      <button type="submit">Load</button>
+    </form>
+    <div class="who">
+      <span id="source" class="muted">No contract loaded</span>
+      <span id="who" class="mono"></span> <span id="balance" class="muted"></span>
+      <button id="use-burner" class="small" title="A throwaway key kept in this browser; studionet GEN only">Use a browser key</button>
+      <button id="faucet" class="small secondary">Get studionet GEN</button>
+      <button id="use-wallet" class="small secondary">Connect wallet</button>
+    </div>
+  </section>
+
+  <div class="grid">
+    <aside>
+      <h2>Rounds</h2>
+      <ul id="rounds" class="rounds"><li class="muted">Load a contract, or open a saved run with <code>?saved=rehearsal</code>.</li></ul>
+      <details id="open-panel" hidden>
+        <summary>Open a round</summary>
+        <form id="open-form" class="stack">
+          <label>Title <input name="r_title" required maxlength="120" value="Docs that help new builders"></label>
+          <label>Rubric <textarea name="r_rubric" required maxlength="2000" rows="5">Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract.</textarea></label>
+          <div class="row">
+            <label>Pool (GEN) <input name="r_pool" value="1" inputmode="decimal"></label>
+            <label>Max nominations <input name="r_max" type="number" min="2" max="30" value="12"></label>
+          </div>
+          <div class="row">
+            <label>Comparisons per contribution <input name="r_degree" type="number" min="1" max="6" value="3"></label>
+            <label>Seed <input id="r_seed" name="r_seed" inputmode="numeric"></label>
+          </div>
+          <div class="row">
+            <label>Appeal window (s) <input name="r_window" type="number" min="0" value="300"></label>
+            <label>Contest bond (GEN) <input name="r_bond" value="0.1" inputmode="decimal"></label>
+          </div>
+          <label class="check"><input name="r_both" type="checkbox" checked> Judge every pair in both orders (cancels position bias, doubles the comparisons)</label>
+          <button type="submit">Open round</button>
+        </form>
+      </details>
+      <h2>Activity</h2>
+      <ul id="log" class="log"></ul>
+    </aside>
+
+    <section id="round-panel" hidden>
+      <div class="round-head">
+        <h2 id="round-title"></h2> <span id="round-phase" class="pill"></span>
+        <button id="refresh" class="small secondary">Refresh</button>
+      </div>
+      <blockquote id="round-rubric"></blockquote>
+      <div id="round-facts" class="facts"></div>
+      <div id="round-actions" class="actions-box"></div>
+
+      <div class="two">
+        <figure>
+          <svg id="graph" role="img" aria-label="Comparison graph"></svg>
+          <figcaption>Each line is a pair. An arrow points from the winner. Amber: the two legs disagree, or a contest split the pair. Dashed: not judged yet. Circle size: fitted strength.</figcaption>
+        </figure>
+        <div>
+          <h3>Standings</h3>
+          <table class="table">
+            <thead><tr><th>Rank</th><th>#</th><th>Contribution</th><th>Payee</th><th class="num">Share</th><th class="num" id="money-head">Projected (GEN)</th><th class="num">Score</th></tr></thead>
+            <tbody id="nominees"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <h3>Comparisons</h3>
+      <p id="comparison-note" class="muted"></p>
+      <table class="table">
+        <thead><tr><th>Leg</th><th>Pair (A vs B)</th><th>Winner</th><th>Reason</th><th></th></tr></thead>
+        <tbody id="comparisons"></tbody>
+      </table>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap muted">
+  <p>Studionet is a test network and its GEN has no value. Contract source, tests and the pre-registered study are in the repository.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

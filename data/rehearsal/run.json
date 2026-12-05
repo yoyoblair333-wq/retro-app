@@ -1,0 +1,2833 @@
+{
+ "network": "direct-mode rehearsal (synthetic pages, simulated jury)",
+ "max_tx": 80,
+ "steps": [
+  {
+   "name": "deploy",
+   "role": "retro-funder",
+   "tx": "0xrehearsal-deploy",
+   "result_name": "MAJORITY_AGREE",
+   "round": "0",
+   "votes": []
+  },
+  {
+   "name": "study.open",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0001",
+   "method": "open_round",
+   "args": [
+    "GenLayer newcomer docs, study round",
+    "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    12,
+    3,
+    true,
+    70,
+    300,
+    100000000000000000
+   ],
+   "value": 5000000000000000000,
+   "execution": "SUCCESS",
+   "returned": "1",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.nominate",
+   "role": "retro-nominator",
+   "tx": "0xrehearsal0002",
+   "method": "nominate_many",
+   "args": [
+    1,
+    [
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx"
+    ],
+    [
+     "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4",
+     "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273",
+     "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64",
+     "0x17846bdbb4032aadf8db1211f7cc610afe74ff21",
+     "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b",
+     "0x471ec34a6637c6cd9cc94dd72330e2745bddba12",
+     "0xcaff018e63cdc84586f1b911a238f2789d816251",
+     "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b",
+     "0xe72d5e5200d4566dbe4935bb8023a345eb830e47",
+     "0x1bbd365fcb0006adfca2dc990e9286935b9674d8",
+     "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467",
+     "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc"
+    ]
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "11",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.close",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0003",
+   "method": "close_nominations",
+   "args": [
+    1
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "34",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.0",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0004",
+   "method": "judge",
+   "args": [
+    1,
+    0
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.1",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0005",
+   "method": "judge",
+   "args": [
+    1,
+    1
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.appeal.1",
+   "role": "retro-contester",
+   "tx": "0xrehearsal-appeal",
+   "result_name": null,
+   "note": "network appeals do not exist in Direct Mode"
+  },
+  {
+   "name": "study.judge.2",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0007",
+   "method": "judge",
+   "args": [
+    1,
+    2
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.0",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0008",
+   "method": "score",
+   "args": [
+    1,
+    0
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "10",
+   "votes": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.3",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0009",
+   "method": "judge",
+   "args": [
+    1,
+    3
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.4",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0010",
+   "method": "judge",
+   "args": [
+    1,
+    4
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.5",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0011",
+   "method": "judge",
+   "args": [
+    1,
+    5
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.1",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0012",
+   "method": "score",
+   "args": [
+    1,
+    1
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "8",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.6",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0013",
+   "method": "judge",
+   "args": [
+    1,
+    6
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.7",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0014",
+   "method": "judge",
+   "args": [
+    1,
+    7
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.8",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0015",
+   "method": "judge",
+   "args": [
+    1,
+    8
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.2",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0016",
+   "method": "score",
+   "args": [
+    1,
+    2
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "8",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.9",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0017",
+   "method": "judge",
+   "args": [
+    1,
+    9
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.10",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0018",
+   "method": "judge",
+   "args": [
+    1,
+    10
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.11",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0019",
+   "method": "judge",
+   "args": [
+    1,
+    11
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.3",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0020",
+   "method": "score",
+   "args": [
+    1,
+    3
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "3",
+   "votes": [
+    "disagree",
+    "disagree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_DISAGREE"
+  },
+  {
+   "name": "study.judge.12",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0021",
+   "method": "judge",
+   "args": [
+    1,
+    12
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.13",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0022",
+   "method": "judge",
+   "args": [
+    1,
+    13
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.14",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0023",
+   "method": "judge",
+   "args": [
+    1,
+    14
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.4",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0024",
+   "method": "score",
+   "args": [
+    1,
+    4
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "3",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.15",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0025",
+   "method": "judge",
+   "args": [
+    1,
+    15
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.16",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0026",
+   "method": "judge",
+   "args": [
+    1,
+    16
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.17",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0027",
+   "method": "judge",
+   "args": [
+    1,
+    17
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.5",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0028",
+   "method": "score",
+   "args": [
+    1,
+    5
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "1",
+   "votes": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.18",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0029",
+   "method": "judge",
+   "args": [
+    1,
+    18
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.19",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0030",
+   "method": "judge",
+   "args": [
+    1,
+    19
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.20",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0031",
+   "method": "judge",
+   "args": [
+    1,
+    20
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.6",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0032",
+   "method": "score",
+   "args": [
+    1,
+    6
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "4",
+   "votes": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.21",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0033",
+   "method": "judge",
+   "args": [
+    1,
+    21
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.22",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0034",
+   "method": "judge",
+   "args": [
+    1,
+    22
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.23",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0035",
+   "method": "judge",
+   "args": [
+    1,
+    23
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.7",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0036",
+   "method": "score",
+   "args": [
+    1,
+    7
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "8",
+   "votes": [
+    "agree",
+    "disagree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_DISAGREE"
+  },
+  {
+   "name": "study.judge.24",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0037",
+   "method": "judge",
+   "args": [
+    1,
+    24
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.25",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0038",
+   "method": "judge",
+   "args": [
+    1,
+    25
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "disagree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_DISAGREE"
+  },
+  {
+   "name": "study.judge.26",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0039",
+   "method": "judge",
+   "args": [
+    1,
+    26
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.8",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0040",
+   "method": "score",
+   "args": [
+    1,
+    8
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "6",
+   "votes": [
+    "agree",
+    "disagree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_DISAGREE"
+  },
+  {
+   "name": "study.judge.27",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0041",
+   "method": "judge",
+   "args": [
+    1,
+    27
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.28",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0042",
+   "method": "judge",
+   "args": [
+    1,
+    28
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.29",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0043",
+   "method": "judge",
+   "args": [
+    1,
+    29
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.9",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0044",
+   "method": "score",
+   "args": [
+    1,
+    9
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "1",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.30",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0045",
+   "method": "judge",
+   "args": [
+    1,
+    30
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.31",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0046",
+   "method": "judge",
+   "args": [
+    1,
+    31
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.32",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0047",
+   "method": "judge",
+   "args": [
+    1,
+    32
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.10",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0048",
+   "method": "score",
+   "args": [
+    1,
+    10
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "2",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.33",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0049",
+   "method": "judge",
+   "args": [
+    1,
+    33
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.score.11",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0050",
+   "method": "score",
+   "args": [
+    1,
+    11
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "1",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.open",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0051",
+   "method": "open_round",
+   "args": [
+    "Retro controls: identical pair and empty page",
+    "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    3,
+    2,
+    true,
+    71,
+    300,
+    100000000000000000
+   ],
+   "value": 300000000000000000,
+   "execution": "SUCCESS",
+   "returned": "2",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.nominate",
+   "role": "retro-nominator",
+   "tx": "0xrehearsal0052",
+   "method": "nominate_many",
+   "args": [
+    2,
+    [
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/264e880c4b432e29166db62d8d6d6266b65ebfd5/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/contributors.cmdx"
+    ],
+    [
+     "0xbf2e8ef4a75c87b86b1dfbff6a2ddd2376011696",
+     "0x26f928f01c79108b15bdc49a391179147de1b354",
+     "0x8eaaa22647a7491e13ecf657c139a111efeace9a"
+    ]
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "2",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.close",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0053",
+   "method": "close_nominations",
+   "args": [
+    2
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "6",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.0",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0054",
+   "method": "judge",
+   "args": [
+    2,
+    0
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.1",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0055",
+   "method": "judge",
+   "args": [
+    2,
+    1
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.2",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0056",
+   "method": "judge",
+   "args": [
+    2,
+    2
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.3",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0057",
+   "method": "judge",
+   "args": [
+    2,
+    3
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.4",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0058",
+   "method": "judge",
+   "args": [
+    2,
+    4
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.5",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0059",
+   "method": "judge",
+   "args": [
+    2,
+    5
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "disagree",
+    "disagree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_DISAGREE"
+  },
+  {
+   "name": "study.contest.0",
+   "role": "retro-contester",
+   "tx": "0xrehearsal0060",
+   "method": "contest",
+   "args": [
+    1,
+    0
+   ],
+   "value": 100000000000000000,
+   "execution": "SUCCESS",
+   "returned": "\"stands\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.judge.25.retry",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0061",
+   "method": "judge",
+   "args": [
+    1,
+    25
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"B\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.judge.5.retry",
+   "role": "retro-keeper",
+   "tx": "0xrehearsal0062",
+   "method": "judge",
+   "args": [
+    2,
+    5
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "\"A\"",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "study.settle",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0063",
+   "method": "settle",
+   "args": [
+    1
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "[1665495453173938917, 1057083912476326836, 287691534607861174, 1303857334076836118, 66861588283971871, 22097523167908532, 205670100358860602, 135990067542686692, 259022189292776131, 18078364305685417, 65986969799901441, 12164962913246269]",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  },
+  {
+   "name": "control.settle",
+   "role": "retro-funder",
+   "tx": "0xrehearsal0064",
+   "method": "settle",
+   "args": [
+    2
+   ],
+   "value": 0,
+   "execution": "SUCCESS",
+   "returned": "[143326179551417057, 143326179551417055, 13347640897165888]",
+   "votes": [],
+   "round": "0",
+   "result_name": "MAJORITY_AGREE"
+  }
+ ],
+ "reads": {
+  "study.rounds": {
+   "method": "get_rounds",
+   "args": [],
+   "value": [
+    {
+     "id": 1,
+     "title": "GenLayer newcomer docs, study round",
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "funder": "0xf1f1f1F1f1f1F1F1f1F1f1F1F1F1F1f1F1f1f1F1",
+     "pool": 5000000000000000000,
+     "phase": "nominating",
+     "seed": 70,
+     "degree": 3,
+     "both_orders": true,
+     "max_nominees": 12,
+     "appeal_window": 300,
+     "contest_bond": 100000000000000000,
+     "opened_at": "2026-12-06T10:00:40Z",
+     "last_activity": "2026-12-06T10:00:40Z",
+     "nominees": 0,
+     "comparisons": 0,
+     "pending": 0,
+     "decided": 0,
+     "split": 0
+    }
+   ]
+  },
+  "control.rounds": {
+   "method": "get_rounds",
+   "args": [],
+   "value": [
+    {
+     "id": 1,
+     "title": "GenLayer newcomer docs, study round",
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "funder": "0xf1f1f1F1f1f1F1F1f1F1f1F1F1F1F1f1F1f1f1F1",
+     "pool": 5000000000000000000,
+     "phase": "judging",
+     "seed": 70,
+     "degree": 3,
+     "both_orders": true,
+     "max_nominees": 12,
+     "appeal_window": 300,
+     "contest_bond": 100000000000000000,
+     "opened_at": "2026-12-06T10:00:40Z",
+     "last_activity": "2026-12-06T10:32:00Z",
+     "nominees": 12,
+     "comparisons": 34,
+     "pending": 1,
+     "decided": 33,
+     "split": 0
+    },
+    {
+     "id": 2,
+     "title": "Retro controls: identical pair and empty page",
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "funder": "0xf1f1f1F1f1f1F1F1f1F1f1F1F1F1F1f1F1f1f1F1",
+     "pool": 300000000000000000,
+     "phase": "nominating",
+     "seed": 71,
+     "degree": 2,
+     "both_orders": true,
+     "max_nominees": 3,
+     "appeal_window": 300,
+     "contest_bond": 100000000000000000,
+     "opened_at": "2026-12-06T10:33:20Z",
+     "last_activity": "2026-12-06T10:33:20Z",
+     "nominees": 0,
+     "comparisons": 0,
+     "pending": 0,
+     "decided": 0,
+     "split": 0
+    }
+   ]
+  },
+  "study.comparisons.before_retry": {
+   "method": "get_comparisons",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "leg": 0,
+     "a": 5,
+     "b": 2,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:02:40Z",
+     "contested": true,
+     "contest_reason": "simulated"
+    },
+    {
+     "leg": 1,
+     "a": 2,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:03:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 2,
+     "a": 2,
+     "b": 4,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "bc64c8bd",
+     "judged_at": "2026-12-06T10:04:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 3,
+     "a": 4,
+     "b": 2,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:05:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 4,
+     "a": 4,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:06:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 5,
+     "a": 1,
+     "b": 4,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "bc64c8bd",
+     "judged_at": "2026-12-06T10:06:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 6,
+     "a": 1,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:08:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 7,
+     "a": 7,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:08:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 8,
+     "a": 0,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "6aca96ef",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:09:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 9,
+     "a": 7,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "6aca96ef",
+     "judged_at": "2026-12-06T10:10:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 10,
+     "a": 0,
+     "b": 8,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "6aca96ef",
+     "fp_b": "a8c0fa98",
+     "judged_at": "2026-12-06T10:11:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 11,
+     "a": 8,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "a8c0fa98",
+     "fp_b": "6aca96ef",
+     "judged_at": "2026-12-06T10:12:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 12,
+     "a": 8,
+     "b": 10,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "a8c0fa98",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:13:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 13,
+     "a": 10,
+     "b": 8,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "a8c0fa98",
+     "judged_at": "2026-12-06T10:14:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 14,
+     "a": 10,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:14:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 15,
+     "a": 11,
+     "b": 10,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "2fbd8ac3",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:16:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 16,
+     "a": 9,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:16:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 17,
+     "a": 11,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "2fbd8ac3",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:17:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 18,
+     "a": 9,
+     "b": 6,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:18:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 19,
+     "a": 6,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:19:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 20,
+     "a": 6,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:20:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 21,
+     "a": 3,
+     "b": 6,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:21:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 22,
+     "a": 5,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:22:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 23,
+     "a": 3,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:22:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 24,
+     "a": 4,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:24:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 25,
+     "a": 11,
+     "b": 4,
+     "state": "pending",
+     "winner": "",
+     "reason": "",
+     "fp_a": "",
+     "fp_b": "",
+     "judged_at": "",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 26,
+     "a": 3,
+     "b": 10,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:25:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 27,
+     "a": 10,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:26:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 28,
+     "a": 6,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:27:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 29,
+     "a": 5,
+     "b": 6,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:28:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 30,
+     "a": 1,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:29:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 31,
+     "a": 9,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:30:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 32,
+     "a": 7,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:30:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 33,
+     "a": 2,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:32:00Z",
+     "contested": false,
+     "contest_reason": ""
+    }
+   ]
+  },
+  "control.comparisons.before_retry": {
+   "method": "get_comparisons",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "leg": 0,
+     "a": 2,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "811c9dc5",
+     "fp_b": "fbb460a3",
+     "judged_at": "2026-12-06T10:35:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 1,
+     "a": 1,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "fbb460a3",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T10:36:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 2,
+     "a": 0,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T10:36:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 3,
+     "a": 2,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "811c9dc5",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:37:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 4,
+     "a": 1,
+     "b": 0,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "fbb460a3",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:38:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 5,
+     "a": 0,
+     "b": 1,
+     "state": "pending",
+     "winner": "",
+     "reason": "",
+     "fp_a": "",
+     "fp_b": "",
+     "judged_at": "",
+     "contested": false,
+     "contest_reason": ""
+    }
+   ]
+  },
+  "study.get_round": {
+   "method": "get_round",
+   "args": [
+    1
+   ],
+   "value": {
+    "id": 1,
+    "title": "GenLayer newcomer docs, study round",
+    "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    "funder": "0xf1f1f1F1f1f1F1F1f1F1f1F1F1F1F1f1F1f1f1F1",
+    "pool": 5100000000000000000,
+    "phase": "settled",
+    "seed": 70,
+    "degree": 3,
+    "both_orders": true,
+    "max_nominees": 12,
+    "appeal_window": 300,
+    "contest_bond": 100000000000000000,
+    "opened_at": "2026-12-06T10:00:40Z",
+    "last_activity": "2026-12-06T10:40:00Z",
+    "nominees": 12,
+    "comparisons": 34,
+    "pending": 0,
+    "decided": 34,
+    "split": 0
+   }
+  },
+  "study.get_nominees": {
+   "method": "get_nominees",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "index": 0,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx",
+     "payee": "0xdf8605EeD1Ed848c987264CAbDF65a67ea9C17F4",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 10,
+     "score_reason": "simulated",
+     "payout": 1665495453173938917
+    },
+    {
+     "index": 1,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx",
+     "payee": "0x21e3C9b175949A2b4ed90fb5e155Fd32247A3273",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 8,
+     "score_reason": "simulated",
+     "payout": 1057083912476326836
+    },
+    {
+     "index": 2,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "payee": "0x8b1adBa3ccfA2757D4823aBf1F153Cb367B9eE64",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 8,
+     "score_reason": "simulated",
+     "payout": 287691534607861174
+    },
+    {
+     "index": 3,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx",
+     "payee": "0x17846BDBB4032aAdF8db1211f7Cc610afE74Ff21",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 1303857334076836118
+    },
+    {
+     "index": 4,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx",
+     "payee": "0x42DBd3047393f48feA31261ff7cBc7E9D81Ede9b",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 3,
+     "score_reason": "simulated",
+     "payout": 66861588283971871
+    },
+    {
+     "index": 5,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx",
+     "payee": "0x471ec34a6637c6Cd9cC94dD72330e2745BDdBa12",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 1,
+     "score_reason": "simulated",
+     "payout": 22097523167908532
+    },
+    {
+     "index": 6,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx",
+     "payee": "0xcaFf018e63cDC84586F1b911A238f2789D816251",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 4,
+     "score_reason": "simulated",
+     "payout": 205670100358860602
+    },
+    {
+     "index": 7,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx",
+     "payee": "0x129f2320E0A8ED31FDB6bFf623dF6558e6309A9B",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 135990067542686692
+    },
+    {
+     "index": 8,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx",
+     "payee": "0xE72d5e5200d4566Dbe4935bb8023a345eb830E47",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 259022189292776131
+    },
+    {
+     "index": 9,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx",
+     "payee": "0x1BBd365fCB0006ADFca2dC990e9286935b9674D8",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 1,
+     "score_reason": "simulated",
+     "payout": 18078364305685417
+    },
+    {
+     "index": 10,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx",
+     "payee": "0x4eF6501E3aeB2c3a7eBFfadd833b819D6982C467",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 2,
+     "score_reason": "simulated",
+     "payout": 65986969799901441
+    },
+    {
+     "index": 11,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx",
+     "payee": "0x8510AeCDd7403ADa6EFeb2eDb4857F2CD80509DC",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": 1,
+     "score_reason": "simulated",
+     "payout": 12164962913246269
+    }
+   ]
+  },
+  "study.get_comparisons": {
+   "method": "get_comparisons",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "leg": 0,
+     "a": 5,
+     "b": 2,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:02:40Z",
+     "contested": true,
+     "contest_reason": "simulated"
+    },
+    {
+     "leg": 1,
+     "a": 2,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:03:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 2,
+     "a": 2,
+     "b": 4,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "bc64c8bd",
+     "judged_at": "2026-12-06T10:04:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 3,
+     "a": 4,
+     "b": 2,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:05:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 4,
+     "a": 4,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:06:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 5,
+     "a": 1,
+     "b": 4,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "bc64c8bd",
+     "judged_at": "2026-12-06T10:06:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 6,
+     "a": 1,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:08:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 7,
+     "a": 7,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:08:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 8,
+     "a": 0,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "6aca96ef",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:09:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 9,
+     "a": 7,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "6aca96ef",
+     "judged_at": "2026-12-06T10:10:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 10,
+     "a": 0,
+     "b": 8,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "6aca96ef",
+     "fp_b": "a8c0fa98",
+     "judged_at": "2026-12-06T10:11:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 11,
+     "a": 8,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "a8c0fa98",
+     "fp_b": "6aca96ef",
+     "judged_at": "2026-12-06T10:12:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 12,
+     "a": 8,
+     "b": 10,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "a8c0fa98",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:13:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 13,
+     "a": 10,
+     "b": 8,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "a8c0fa98",
+     "judged_at": "2026-12-06T10:14:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 14,
+     "a": 10,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:14:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 15,
+     "a": 11,
+     "b": 10,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "2fbd8ac3",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:16:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 16,
+     "a": 9,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:16:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 17,
+     "a": 11,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "2fbd8ac3",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:17:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 18,
+     "a": 9,
+     "b": 6,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:18:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 19,
+     "a": 6,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:19:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 20,
+     "a": 6,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:20:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 21,
+     "a": 3,
+     "b": 6,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:21:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 22,
+     "a": 5,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:22:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 23,
+     "a": 3,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:22:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 24,
+     "a": 4,
+     "b": 11,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "bc64c8bd",
+     "fp_b": "2fbd8ac3",
+     "judged_at": "2026-12-06T10:24:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 25,
+     "a": 11,
+     "b": 4,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "2fbd8ac3",
+     "fp_b": "bc64c8bd",
+     "judged_at": "2026-12-06T10:40:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 26,
+     "a": 3,
+     "b": 10,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "3dcf9601",
+     "fp_b": "3c9d4a35",
+     "judged_at": "2026-12-06T10:25:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 27,
+     "a": 10,
+     "b": 3,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "3c9d4a35",
+     "fp_b": "3dcf9601",
+     "judged_at": "2026-12-06T10:26:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 28,
+     "a": 6,
+     "b": 5,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "f2adcea6",
+     "fp_b": "bca58bc5",
+     "judged_at": "2026-12-06T10:27:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 29,
+     "a": 5,
+     "b": 6,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "bca58bc5",
+     "fp_b": "f2adcea6",
+     "judged_at": "2026-12-06T10:28:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 30,
+     "a": 1,
+     "b": 9,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "373254c7",
+     "fp_b": "7e7c4ca5",
+     "judged_at": "2026-12-06T10:29:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 31,
+     "a": 9,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "7e7c4ca5",
+     "fp_b": "373254c7",
+     "judged_at": "2026-12-06T10:30:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 32,
+     "a": 7,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "06bd517f",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:30:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 33,
+     "a": 2,
+     "b": 7,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "06bd517f",
+     "judged_at": "2026-12-06T10:32:00Z",
+     "contested": false,
+     "contest_reason": ""
+    }
+   ]
+  },
+  "study.get_standings": {
+   "method": "get_standings",
+   "args": [
+    1
+   ],
+   "value": {
+    "strengths": [
+     11244454122,
+     7136814174,
+     1942325484,
+     8802884419,
+     451410456,
+     149189591,
+     1388564588,
+     918125638,
+     1748766782,
+     122054574,
+     445505542,
+     82130736
+    ],
+    "projected": [
+     1665495453173938917,
+     1057083912476326836,
+     287691534607861174,
+     1303857334076836118,
+     66861588283971871,
+     22097523167908532,
+     205670100358860602,
+     135990067542686692,
+     259022189292776131,
+     18078364305685417,
+     65986969799901441,
+     12164962913246269
+    ]
+   }
+  },
+  "control.get_round": {
+   "method": "get_round",
+   "args": [
+    2
+   ],
+   "value": {
+    "id": 2,
+    "title": "Retro controls: identical pair and empty page",
+    "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    "funder": "0xf1f1f1F1f1f1F1F1f1F1f1F1F1F1F1f1F1f1f1F1",
+    "pool": 300000000000000000,
+    "phase": "settled",
+    "seed": 71,
+    "degree": 2,
+    "both_orders": true,
+    "max_nominees": 3,
+    "appeal_window": 300,
+    "contest_bond": 100000000000000000,
+    "opened_at": "2026-12-06T10:33:20Z",
+    "last_activity": "2026-12-06T10:40:40Z",
+    "nominees": 3,
+    "comparisons": 6,
+    "pending": 0,
+    "decided": 6,
+    "split": 0
+   }
+  },
+  "control.get_nominees": {
+   "method": "get_nominees",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "index": 0,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "payee": "0xbf2E8eF4A75C87B86b1DfBFF6a2ddD2376011696",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 143326179551417057
+    },
+    {
+     "index": 1,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/264e880c4b432e29166db62d8d6d6266b65ebfd5/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "payee": "0x26F928F01c79108B15BdC49a391179147DE1B354",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 143326179551417055
+    },
+    {
+     "index": 2,
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/contributors.cmdx",
+     "payee": "0x8EAaA22647A7491e13eCF657c139A111efeaCE9a",
+     "nominator": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+     "score": -1,
+     "score_reason": "",
+     "payout": 13347640897165888
+    }
+   ]
+  },
+  "control.get_comparisons": {
+   "method": "get_comparisons",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "leg": 0,
+     "a": 2,
+     "b": 1,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "811c9dc5",
+     "fp_b": "fbb460a3",
+     "judged_at": "2026-12-06T10:35:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 1,
+     "a": 1,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "fbb460a3",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T10:36:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 2,
+     "a": 0,
+     "b": 2,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T10:36:40Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 3,
+     "a": 2,
+     "b": 0,
+     "state": "decided",
+     "winner": "B",
+     "reason": "simulated",
+     "fp_a": "811c9dc5",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:37:20Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 4,
+     "a": 1,
+     "b": 0,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "fbb460a3",
+     "fp_b": "79fdaebc",
+     "judged_at": "2026-12-06T10:38:00Z",
+     "contested": false,
+     "contest_reason": ""
+    },
+    {
+     "leg": 5,
+     "a": 0,
+     "b": 1,
+     "state": "decided",
+     "winner": "A",
+     "reason": "simulated",
+     "fp_a": "79fdaebc",
+     "fp_b": "fbb460a3",
+     "judged_at": "2026-12-06T10:40:40Z",
+     "contested": false,
+     "contest_reason": ""
+    }
+   ]
+  },
+  "control.get_standings": {
+   "method": "get_standings",
+   "args": [
+    2
+   ],
+   "value": {
+    "strengths": [
+     2033461925,
+     2033461925,
+     189371681
+    ],
+    "projected": [
+     143326179551417057,
+     143326179551417055,
+     13347640897165888
+    ]
+   }
+  }
+ },
+ "settle_messages": [
+  {
+   "kind": "EthSend",
+   "to": "0xdf8605EeD1Ed848c987264CAbDF65a67ea9C17F4",
+   "value": 1665495453173938917
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x21e3C9b175949A2b4ed90fb5e155Fd32247A3273",
+   "value": 1057083912476326836
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x8b1adBa3ccfA2757D4823aBf1F153Cb367B9eE64",
+   "value": 287691534607861174
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x17846BDBB4032aAdF8db1211f7Cc610afE74Ff21",
+   "value": 1303857334076836118
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x42DBd3047393f48feA31261ff7cBc7E9D81Ede9b",
+   "value": 66861588283971871
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x471ec34a6637c6Cd9cC94dD72330e2745BDdBa12",
+   "value": 22097523167908532
+  },
+  {
+   "kind": "EthSend",
+   "to": "0xcaFf018e63cDC84586F1b911A238f2789D816251",
+   "value": 205670100358860602
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x129f2320E0A8ED31FDB6bFf623dF6558e6309A9B",
+   "value": 135990067542686692
+  },
+  {
+   "kind": "EthSend",
+   "to": "0xE72d5e5200d4566Dbe4935bb8023a345eb830E47",
+   "value": 259022189292776131
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x1BBd365fCB0006ADFca2dC990e9286935b9674D8",
+   "value": 18078364305685417
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x4eF6501E3aeB2c3a7eBFfadd833b819D6982C467",
+   "value": 65986969799901441
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x8510AeCDd7403ADa6EFeb2eDb4857F2CD80509DC",
+   "value": 12164962913246269
+  },
+  {
+   "kind": "EthSend",
+   "to": "0xbf2E8eF4A75C87B86b1DfBFF6a2ddD2376011696",
+   "value": 143326179551417057
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x26F928F01c79108B15BdC49a391179147DE1B354",
+   "value": 143326179551417055
+  },
+  {
+   "kind": "EthSend",
+   "to": "0x8EAaA22647A7491e13eCF657c139A111efeaCE9a",
+   "value": 13347640897165888
+  }
+ ]
+}

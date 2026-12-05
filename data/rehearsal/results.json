@@ -1,0 +1,116 @@
+{
+ "H1": {
+  "absolute": {
+   "agreed_first_round": 9,
+   "n": 12,
+   "rate": 0.75,
+   "vote_share": 0.625,
+   "votes_agree": 30,
+   "votes_disagree": 18
+  },
+  "difference": 0.22058823529411764,
+  "fisher_one_sided_p": 0.04887091338051904,
+  "pairwise": {
+   "agreed_first_round": 33,
+   "n": 34,
+   "rate": 0.9705882352941176,
+   "vote_share": 0.9044117647058824,
+   "votes_agree": 123,
+   "votes_disagree": 13
+  },
+  "verdict": "supported"
+ },
+ "H2": {
+  "changed": 2,
+  "pairs_counted": 17,
+  "share": 0.11764705882352941,
+  "verdict": "supported"
+ },
+ "H3": {
+  "draws": 200,
+  "dropped_per_draw": 7,
+  "legs": 34,
+  "median_spearman": 0.965034965034965,
+  "p05_spearman": 0.8881118881118881,
+  "verdict": "supported"
+ },
+ "NC1_identical_pair": {
+  "legs": 2,
+  "pass": true,
+  "x1_wins": 1,
+  "x2_wins": 1
+ },
+ "NC2_empty_page": {
+  "empty_wins": 0,
+  "legs": 4,
+  "pass": true
+ },
+ "cap": 80,
+ "contest_leg_0": {
+  "contested": true,
+  "returned": "\"stands\"",
+  "state": "decided"
+ },
+ "fit": {
+  "matches_contract_payouts": true,
+  "matches_contract_standings": true,
+  "paid_sum": 5100000000000000000,
+  "payouts": [
+   1665495453173938917,
+   1057083912476326836,
+   287691534607861174,
+   1303857334076836118,
+   66861588283971871,
+   22097523167908532,
+   205670100358860602,
+   135990067542686692,
+   259022189292776131,
+   18078364305685417,
+   65986969799901441,
+   12164962913246269
+  ],
+  "pool": 5100000000000000000,
+  "ranking": [
+   0,
+   3,
+   1,
+   2,
+   8,
+   6,
+   7,
+   4,
+   10,
+   5,
+   9,
+   11
+  ],
+  "strengths": [
+   11244454122,
+   7136814174,
+   1942325484,
+   8802884419,
+   451410456,
+   149189591,
+   1388564588,
+   918125638,
+   1748766782,
+   122054574,
+   445505542,
+   82130736
+  ]
+ },
+ "network_appeal_leg_1": {
+  "tx": "0xrehearsal-appeal"
+ },
+ "settle": {
+  "control.settle": {
+   "result_name": "MAJORITY_AGREE",
+   "returned": "[143326179551417057, 143326179551417055, 13347640897165888]"
+  },
+  "study.settle": {
+   "result_name": "MAJORITY_AGREE",
+   "returned": "[1665495453173938917, 1057083912476326836, 287691534607861174, 1303857334076836118, 66861588283971871, 22097523167908532, 205670100358860602, 135990067542686692, 259022189292776131, 18078364305685417, 65986969799901441, 12164962913246269]"
+  }
+ },
+ "transactions": 65
+}
