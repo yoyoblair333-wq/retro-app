@@ -1,0 +1,2979 @@
+{
+ "network": "studionet",
+ "rpc": "https://studio.genlayer.com/api",
+ "genlayer_py": "0.19.2",
+ "max_tx": 80,
+ "steps": [
+  {
+   "name": "deploy",
+   "role": "retro-funder",
+   "tx": "0x7eb5ddf37c4124f0a3a796283a9262f6a1d5d4984ad9e62a37b3af5ba0ef5324",
+   "sent_at": "2026-12-05T23:37:36Z",
+   "source_sha256": "5e3f31d1e1a05a5e0c2f6ab2d5560772a6afad9f10955e65cb1cbf51cb028bfe",
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:37:42Z",
+   "returned": "null",
+   "address": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC"
+  },
+  {
+   "name": "study.open",
+   "role": "retro-funder",
+   "tx": "0x5dde8ace35062e7f7aba31326c8adf7daa9f16eb683d8bde4501b1ea93d2ef9b",
+   "sent_at": "2026-12-05T23:37:44Z",
+   "method": "open_round",
+   "args": [
+    "GenLayer newcomer docs, study round",
+    "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    12,
+    3,
+    true,
+    70,
+    300,
+    100000000000000000
+   ],
+   "value": 5000000000000000000,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:38:33Z",
+   "returned": "1"
+  },
+  {
+   "name": "study.nominate",
+   "role": "retro-nominator",
+   "tx": "0xb39693e3788330bc08754a32c4e2d328b2eca8ebe0645434ca1b99e945bbd6e9",
+   "sent_at": "2026-12-05T23:38:36Z",
+   "method": "nominate_many",
+   "args": [
+    1,
+    [
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx"
+    ],
+    [
+     "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4",
+     "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273",
+     "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64",
+     "0x17846bdbb4032aadf8db1211f7cc610afe74ff21",
+     "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b",
+     "0x471ec34a6637c6cd9cc94dd72330e2745bddba12",
+     "0xcaff018e63cdc84586f1b911a238f2789d816251",
+     "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b",
+     "0xe72d5e5200d4566dbe4935bb8023a345eb830e47",
+     "0x1bbd365fcb0006adfca2dc990e9286935b9674d8",
+     "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467",
+     "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc"
+    ]
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:38:42Z",
+   "returned": "11"
+  },
+  {
+   "name": "study.close",
+   "role": "retro-funder",
+   "tx": "0x10850da575c899f1eca59ff4a743022e6733cfec01a82e0e1de60113ad996024",
+   "sent_at": "2026-12-05T23:38:44Z",
+   "method": "close_nominations",
+   "args": [
+    1
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:38:50Z",
+   "returned": "34"
+  },
+  {
+   "name": "study.judge.0",
+   "role": "retro-keeper",
+   "tx": "0x2243ee4908ce52b322eb636ec0001614b90b1537e2e078cbc012b05e2198c39a",
+   "sent_at": "2026-12-05T23:39:35Z",
+   "method": "judge",
+   "args": [
+    1,
+    0
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:39:51Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.1",
+   "role": "retro-keeper",
+   "tx": "0x266f38590f11e1692308522f27cbdb4d130600710f144ae220c75e8578c8fa25",
+   "sent_at": "2026-12-05T23:39:53Z",
+   "method": "judge",
+   "args": [
+    1,
+    1
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:40:04Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.appeal.1",
+   "role": "retro-contester",
+   "tx": null,
+   "appealed_tx": "0x266f38590f11e1692308522f27cbdb4d130600710f144ae220c75e8578c8fa25",
+   "result_name": "NOT_APPEALABLE",
+   "can_appeal": false,
+   "sent_at": "2026-12-05T23:43:31Z",
+   "reverted_evm_tx": "0xd63b37d8c7fb8860d65683c46af00f061c76ec50b80963c05867b76370e30e8d",
+   "error": "Appeal reverted: CanNotAppeal (gen_estimateLatestAppealCharge also refused)"
+  },
+  {
+   "name": "study.judge.2",
+   "role": "retro-keeper",
+   "tx": "0xba8b9287411ea522e9b78c052acbded4bb8490be34d4673b14d2e8ab3b6fed9b",
+   "sent_at": "2026-12-05T23:43:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    2
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:43:44Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.0",
+   "role": "retro-keeper",
+   "tx": "0xde6d2436c30f4957f34f5a9700641a585f34ac2d6c3414ad8591d3267304696d",
+   "sent_at": "2026-12-05T23:43:46Z",
+   "method": "score",
+   "args": [
+    1,
+    0
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "decided_at": "2026-12-05T23:44:31Z",
+   "returned": "8"
+  },
+  {
+   "name": "study.judge.3",
+   "role": "retro-keeper",
+   "tx": "0xae166d57ea3aa4824b949d7c2012bd7c434336cc8ad0414035722350e5da9b4f",
+   "sent_at": "2026-12-05T23:44:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    3
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:44:44Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.4",
+   "role": "retro-keeper",
+   "tx": "0xf97e744f3589a2007e616fd29130264c974c126091b38d5c2b61f15f1e6d5730",
+   "sent_at": "2026-12-05T23:44:46Z",
+   "method": "judge",
+   "args": [
+    1,
+    4
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:45:02Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.5",
+   "role": "retro-keeper",
+   "tx": "0x3b2944575458d5a097da7e7718c1b8e85c84854623b14525774e124f6d0262b1",
+   "sent_at": "2026-12-05T23:45:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    5
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:45:50Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.1",
+   "role": "retro-keeper",
+   "tx": "0x2991fce2bdb8be8c0da7bba65c6a61cedf7f6b33257682b46df69d7c5d4e9d8c",
+   "sent_at": "2026-12-05T23:45:52Z",
+   "method": "score",
+   "args": [
+    1,
+    1
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:46:03Z",
+   "returned": "9"
+  },
+  {
+   "name": "study.judge.6",
+   "role": "retro-keeper",
+   "tx": "0x45f47aae208ba81e42faba3af61036c09c62f22766e530b118e4169a650aa728",
+   "sent_at": "2026-12-05T23:46:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    6
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:46:45Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.7",
+   "role": "retro-keeper",
+   "tx": "0x1a1556f21bb6681fb91fa593e450113dbc21fc9f5f955a958b4b6c6f294bb625",
+   "sent_at": "2026-12-05T23:46:52Z",
+   "method": "judge",
+   "args": [
+    1,
+    7
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:47:03Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.8",
+   "role": "retro-keeper",
+   "tx": "0x998fa04ff2bb89477dd1c000cde2d96652203baf3245b010211b0a4ecb712513",
+   "sent_at": "2026-12-05T23:47:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    8
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:47:44Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.2",
+   "role": "retro-keeper",
+   "tx": "0xbbc67419c96cbd22e12b4133583c42c03a3b14f737daef937c876f18098ff608",
+   "sent_at": "2026-12-05T23:47:51Z",
+   "method": "score",
+   "args": [
+    1,
+    2
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:48:13Z",
+   "returned": "8"
+  },
+  {
+   "name": "study.judge.9",
+   "role": "retro-keeper",
+   "tx": "0x4e2da91ab03c179e65b012394b074c29910bd426ae0a69a91b8b30dc1f093009",
+   "sent_at": "2026-12-05T23:48:34Z",
+   "method": "judge",
+   "args": [
+    1,
+    9
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:48:45Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.10",
+   "role": "retro-keeper",
+   "tx": "0x5c2926a3f8c744e7e7e3800e25c843293ae2f380d09bca7804f13fdf01bf2d58",
+   "sent_at": "2026-12-05T23:48:52Z",
+   "method": "judge",
+   "args": [
+    1,
+    10
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:49:03Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.11",
+   "role": "retro-keeper",
+   "tx": "0x4c1f9e66b3e93ba19eb1ae4d59e09bca39d79eed0f24530f5eca4bb5df2b54e5",
+   "sent_at": "2026-12-05T23:49:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    11
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:49:34Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.score.3",
+   "role": "retro-keeper",
+   "tx": "0x2f03538f6c48a1793035a97bc6e052183b5c468486b4914aa5d8c673c12387c6",
+   "sent_at": "2026-12-05T23:49:46Z",
+   "method": "score",
+   "args": [
+    1,
+    3
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:50:07Z",
+   "returned": "7"
+  },
+  {
+   "name": "study.judge.12",
+   "role": "retro-keeper",
+   "tx": "0xd7193ac0a9fa52bd1711df2848193d0902952d70d49ac429c668b07605f28042",
+   "sent_at": "2026-12-05T23:50:15Z",
+   "method": "judge",
+   "args": [
+    1,
+    12
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:50:34Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.13",
+   "role": "retro-keeper",
+   "tx": "0xe9547824a3d4571cd130a2acf3bfdefd03c21e09c827d140888adbb36e4ce55e",
+   "sent_at": "2026-12-05T23:50:46Z",
+   "method": "judge",
+   "args": [
+    1,
+    13
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:51:08Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.14",
+   "role": "retro-keeper",
+   "tx": "0xcbc7ded4986b2a832b8fd3d8c729b3b058af328b4a0c14ba33e7c6e8de72d114",
+   "sent_at": "2026-12-05T23:51:15Z",
+   "method": "judge",
+   "args": [
+    1,
+    14
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:51:34Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.4",
+   "role": "retro-keeper",
+   "tx": "0xea3692cbd174be704f68cfc472bfab53123f88c6775c693257338d91046378f6",
+   "sent_at": "2026-12-05T23:51:46Z",
+   "method": "score",
+   "args": [
+    1,
+    4
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:52:08Z",
+   "returned": "3"
+  },
+  {
+   "name": "study.judge.15",
+   "role": "retro-keeper",
+   "tx": "0x88bb9ba1f39d5b57508d736a9ed685c78e1d53ce635579c758b2c5793b6aeeb0",
+   "sent_at": "2026-12-05T23:52:15Z",
+   "method": "judge",
+   "args": [
+    1,
+    15
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "decided_at": "2026-12-05T23:52:56Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.16",
+   "role": "retro-keeper",
+   "tx": "0xdd5d3e39af7c6a289650689d4f517f5b74e774c05ed6f36519936e68faeeee17",
+   "sent_at": "2026-12-05T23:53:03Z",
+   "method": "judge",
+   "args": [
+    1,
+    16
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "decided_at": "2026-12-05T23:53:19Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.17",
+   "role": "retro-keeper",
+   "tx": "0xa94cd333119b5611850fd10b3a4116f1432e4707352c9d5ed4f94a28342e3b2e",
+   "sent_at": "2026-12-05T23:53:21Z",
+   "method": "judge",
+   "args": [
+    1,
+    17
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:53:35Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.5",
+   "role": "retro-keeper",
+   "tx": "0x6c6ade04146d172b06e4b0034c4f84bb5c7ef15daed0e9a0a3f523d06c836d9c",
+   "sent_at": "2026-12-05T23:53:58Z",
+   "method": "score",
+   "args": [
+    1,
+    5
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:54:14Z",
+   "returned": "1"
+  },
+  {
+   "name": "study.judge.18",
+   "role": "retro-keeper",
+   "tx": "0x3e47b741007c629b121c59e4088edee9c5fdc2dbcb9909f8d940f305367e3180",
+   "sent_at": "2026-12-05T23:54:21Z",
+   "method": "judge",
+   "args": [
+    1,
+    18
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:54:32Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.19",
+   "role": "retro-keeper",
+   "tx": "0xee3338ceb6905f434516ae1af386956f4569654c23757cccee9e5818fc9f3ee1",
+   "sent_at": "2026-12-05T23:54:58Z",
+   "method": "judge",
+   "args": [
+    1,
+    19
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:55:09Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.20",
+   "role": "retro-keeper",
+   "tx": "0xc9afe8f0f109b8929e68850654a6d6e8eaacf8ec2b81d478fd47ad14cc147626",
+   "sent_at": "2026-12-05T23:55:21Z",
+   "method": "judge",
+   "args": [
+    1,
+    20
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:55:32Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.score.6",
+   "role": "retro-keeper",
+   "tx": "0xce703becfadb2a9c91b9bbd35a9a46938ffcc4de251a018c836940d8ef1a216e",
+   "sent_at": "2026-12-05T23:55:52Z",
+   "method": "score",
+   "args": [
+    1,
+    6
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "disagree"
+   ],
+   "decided_at": "2026-12-05T23:55:58Z",
+   "returned": "3"
+  },
+  {
+   "name": "study.judge.21",
+   "role": "retro-keeper",
+   "tx": "0x42428c0acb07a7d9bb9785489ed69f1f0845d77d6604d48ef2572861fd7166ff",
+   "sent_at": "2026-12-05T23:56:15Z",
+   "method": "judge",
+   "args": [
+    1,
+    21
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:56:26Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.22",
+   "role": "retro-keeper",
+   "tx": "0x2427e07acb1c1b9542f30fea0f100168445a97526a0b7900261081b60c72e608",
+   "sent_at": "2026-12-05T23:56:33Z",
+   "method": "judge",
+   "args": [
+    1,
+    22
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:56:47Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.23",
+   "role": "retro-keeper",
+   "tx": "0x5f46b9f59837781fc2179dd7b0757676ab9e5653e9ec8a3c2cab2e2eda418088",
+   "sent_at": "2026-12-05T23:57:10Z",
+   "method": "judge",
+   "args": [
+    1,
+    23
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:57:16Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.7",
+   "role": "retro-keeper",
+   "tx": "0xc377411b5208e655ad6ed7a5f9e4b7ea254d27c3305edd1c9d93d518771ac648",
+   "sent_at": "2026-12-05T23:57:27Z",
+   "method": "score",
+   "args": [
+    1,
+    7
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:57:43Z",
+   "returned": "3"
+  },
+  {
+   "name": "study.judge.24",
+   "role": "retro-keeper",
+   "tx": "0x8aa1f70aaf6f41778f8abe1cddc7159763510c9fb999aec83eeddfb62ff8b331",
+   "sent_at": "2026-12-05T23:57:59Z",
+   "method": "judge",
+   "args": [
+    1,
+    24
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:58:10Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.25",
+   "role": "retro-keeper",
+   "tx": "0x5759c880fe1bbbce03659613d614290b9b8e26c768e3468b142ae8be5e0845dc",
+   "sent_at": "2026-12-05T23:58:27Z",
+   "method": "judge",
+   "args": [
+    1,
+    25
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:58:43Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.26",
+   "role": "retro-keeper",
+   "tx": "0x708ced8ee37a72e8f852b27820b420910744a0fd1282612076814ff64740d944",
+   "sent_at": "2026-12-05T23:58:59Z",
+   "method": "judge",
+   "args": [
+    1,
+    26
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:59:05Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.8",
+   "role": "retro-keeper",
+   "tx": "0x2b6cbe210c5786bab0bf2a797ad3c7ef463c347f93bdd433eac6351f321ac87f",
+   "sent_at": "2026-12-05T23:59:22Z",
+   "method": "score",
+   "args": [
+    1,
+    8
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:59:38Z",
+   "returned": "1"
+  },
+  {
+   "name": "study.judge.27",
+   "role": "retro-keeper",
+   "tx": "0x872627df588d1cbc8a52c2010955f811cec89e22fc608173f48108868c6baf04",
+   "sent_at": "2026-12-05T23:59:45Z",
+   "method": "judge",
+   "args": [
+    1,
+    27
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-05T23:59:54Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.28",
+   "role": "retro-keeper",
+   "tx": "0xafc794deb6e5e5fa4ef8b3546dfc1e1cd46ee47f0034e0845b9da9ace7e039f2",
+   "sent_at": "2026-12-06T00:00:12Z",
+   "method": "judge",
+   "args": [
+    1,
+    28
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:00:33Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.29",
+   "role": "retro-keeper",
+   "tx": "0x4a3da3db489a0ca3f2e3aca92d1955dacbd96432b0f0eaec9981500a5f496980",
+   "sent_at": "2026-12-06T00:00:45Z",
+   "method": "judge",
+   "args": [
+    1,
+    29
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:01:02Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.score.9",
+   "role": "retro-keeper",
+   "tx": "0x50763162196e050fcee5f5f48c12e92315551c21c660aa468d2e691dd917b275",
+   "sent_at": "2026-12-06T00:01:12Z",
+   "method": "score",
+   "args": [
+    1,
+    9
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:01:23Z",
+   "returned": "1"
+  },
+  {
+   "name": "study.judge.30",
+   "role": "retro-keeper",
+   "tx": "0xc03e66daa8db4ee7b4e74cfe97c613a40b2ec8bb0ae0854f849b1fa425864c4c",
+   "sent_at": "2026-12-06T00:01:40Z",
+   "method": "judge",
+   "args": [
+    1,
+    30
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:01:56Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.judge.31",
+   "role": "retro-keeper",
+   "tx": "0xedb292e4c878bba5095f8b8acf2206805903ebfff7d9b5be0057f1cc886ddc01",
+   "sent_at": "2026-12-06T00:02:06Z",
+   "method": "judge",
+   "args": [
+    1,
+    31
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:02:12Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.judge.32",
+   "role": "retro-keeper",
+   "tx": "0x80ea191755445c6dcf0131bc5f69625c8bf8ccc266bd5065512a7fc7b714892d",
+   "sent_at": "2026-12-06T00:02:35Z",
+   "method": "judge",
+   "args": [
+    1,
+    32
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:02:50Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "study.score.10",
+   "role": "retro-keeper",
+   "tx": "0xe3ffbcdc2c37fe4884ac3a52ebdf577cbd231343e627b178a73c564edd23c03c",
+   "sent_at": "2026-12-06T00:03:03Z",
+   "method": "score",
+   "args": [
+    1,
+    10
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:03:09Z",
+   "returned": "1"
+  },
+  {
+   "name": "study.judge.33",
+   "role": "retro-keeper",
+   "tx": "0x7681e19ced127380f9023c5db710bc0052c2ed85225a350e40aa230bb410889c",
+   "sent_at": "2026-12-06T00:03:24Z",
+   "method": "judge",
+   "args": [
+    1,
+    33
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:03:29Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.score.11",
+   "role": "retro-keeper",
+   "tx": "0xe5e8638d9b0530a54d784b3f4ea255ccbd7bb210dc1ce2dffbbec34d04d08016",
+   "sent_at": "2026-12-06T00:03:51Z",
+   "method": "score",
+   "args": [
+    1,
+    11
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:04:02Z",
+   "returned": "1"
+  },
+  {
+   "name": "control.open",
+   "role": "retro-funder",
+   "tx": "0x05f154e2c71e036639fe1b38aaf50dd7b6f7a26f9533adfee6f844fc3a54aa55",
+   "sent_at": "2026-12-06T00:04:10Z",
+   "method": "open_round",
+   "args": [
+    "Retro controls: identical pair and empty page",
+    "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    3,
+    2,
+    true,
+    71,
+    300,
+    100000000000000000
+   ],
+   "value": 300000000000000000,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:04:13Z",
+   "returned": "2"
+  },
+  {
+   "name": "control.nominate",
+   "role": "retro-nominator",
+   "tx": "0x2c492ecf60c76a09b99ba0851e3bc7fcc35ecd4c0cc9743d41bac983924ee0fd",
+   "sent_at": "2026-12-06T00:04:41Z",
+   "method": "nominate_many",
+   "args": [
+    2,
+    [
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/264e880c4b432e29166db62d8d6d6266b65ebfd5/pages/developers/intelligent-contracts/features/value-transfers.mdx",
+     "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/contributors.cmdx"
+    ],
+    [
+     "0xbf2e8ef4a75c87b86b1dfbff6a2ddd2376011696",
+     "0x26f928f01c79108b15bdc49a391179147de1b354",
+     "0x8eaaa22647a7491e13ecf657c139a111efeace9a"
+    ]
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:04:46Z",
+   "returned": "2"
+  },
+  {
+   "name": "control.close",
+   "role": "retro-funder",
+   "tx": "0x1f75f41be4404aeed31b10320f3bb079c35d10364f0a451c271d15b82d3e42b5",
+   "sent_at": "2026-12-06T00:05:03Z",
+   "method": "close_nominations",
+   "args": [
+    2
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:05:09Z",
+   "returned": "6"
+  },
+  {
+   "name": "control.judge.0",
+   "role": "retro-keeper",
+   "tx": "0xde4dbb0a177613f94eb5ee62ee249ec854ba308d388baf6fbbbfd0e38ea942a2",
+   "sent_at": "2026-12-06T00:05:20Z",
+   "method": "judge",
+   "args": [
+    2,
+    0
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:05:25Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "control.judge.1",
+   "role": "retro-keeper",
+   "tx": "0x97678176078235067160b1e5b7a85b6eee3a2c0697bf7402ad1ae78545513757",
+   "sent_at": "2026-12-06T00:05:52Z",
+   "method": "judge",
+   "args": [
+    2,
+    1
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:05:58Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "control.judge.2",
+   "role": "retro-keeper",
+   "tx": "0xb150182b5240aa21be276bcd65057618916d76ab88825f8d2951b98a38e0a7c4",
+   "sent_at": "2026-12-06T00:06:10Z",
+   "method": "judge",
+   "args": [
+    2,
+    2
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:06:26Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "control.judge.3",
+   "role": "retro-keeper",
+   "tx": "0x976b6b404797fb1fba7fa36a9c5afba4747dfac558510c2091b5691b2c8daeb4",
+   "sent_at": "2026-12-06T00:06:42Z",
+   "method": "judge",
+   "args": [
+    2,
+    3
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:06:47Z",
+   "returned": "\"B\""
+  },
+  {
+   "name": "control.judge.4",
+   "role": "retro-keeper",
+   "tx": "0x399cbc31f8d0795ce51c30b1fc1a9f07f51ace5f48ed9873d0203f4cd0abd430",
+   "sent_at": "2026-12-06T00:07:04Z",
+   "method": "judge",
+   "args": [
+    2,
+    4
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:07:21Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "control.judge.5",
+   "role": "retro-keeper",
+   "tx": "0x2a4e0ba7e4007b9498ac87c26cab8d18ae8e6f6a093ecc32551c2092e4987aae",
+   "sent_at": "2026-12-06T00:07:31Z",
+   "method": "judge",
+   "args": [
+    2,
+    5
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:07:42Z",
+   "returned": "\"A\""
+  },
+  {
+   "name": "study.contest.0",
+   "role": "retro-contester",
+   "tx": "0x107e15a0fb4f440f6c403b2a0d7f135d5b5c4d9ae6c30eda331fe0efff2653d8",
+   "sent_at": "2026-12-06T00:08:04Z",
+   "method": "contest",
+   "args": [
+    1,
+    0
+   ],
+   "value": 100000000000000000,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:08:10Z",
+   "returned": "\"stands\""
+  },
+  {
+   "name": "study.settle",
+   "role": "retro-funder",
+   "tx": "0x93e2d48fbde409560c2c397419743716a1294cff22c3b9cf72fc7fa837f26789",
+   "sent_at": "2026-12-06T00:13:51Z",
+   "method": "settle",
+   "args": [
+    1
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:14:28Z",
+   "returned": "[1101793227588765598,1001898635791054364,1081631184385657687,1205665318622106381,148708152436758001,28230307881008206,197569153891638648,48534389834461742,189255465411520769,9551352531669812,39010953134171043,48151858491187749]"
+  },
+  {
+   "name": "control.settle",
+   "role": "retro-funder",
+   "tx": "0x5194a8617fc393b3ca55f03d20d7591aae97c52e68dfa2d4d1a2214beaa75b46",
+   "sent_at": "2026-12-06T00:14:32Z",
+   "method": "settle",
+   "args": [
+    2
+   ],
+   "value": 0,
+   "result_name": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "round": "0",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "decided_at": "2026-12-06T00:14:37Z",
+   "returned": "[143326179551417057,143326179551417055,13347640897165888]"
+  }
+ ],
+ "reads": {
+  "study.rounds": {
+   "at": "2026-12-05T23:38:34Z",
+   "method": "get_rounds",
+   "args": [],
+   "value": [
+    {
+     "appeal_window": 300,
+     "both_orders": true,
+     "comparisons": 0,
+     "contest_bond": 100000000000000000,
+     "decided": 0,
+     "degree": 3,
+     "funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "id": 1,
+     "last_activity": "2026-12-05T23:37:44Z",
+     "max_nominees": 12,
+     "nominees": 0,
+     "opened_at": "2026-12-05T23:37:44Z",
+     "pending": 0,
+     "phase": "nominating",
+     "pool": 5000000000000000000,
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "seed": 70,
+     "split": 0,
+     "title": "GenLayer newcomer docs, study round"
+    }
+   ]
+  },
+  "control.rounds": {
+   "at": "2026-12-06T00:04:14Z",
+   "method": "get_rounds",
+   "args": [],
+   "value": [
+    {
+     "appeal_window": 300,
+     "both_orders": true,
+     "comparisons": 34,
+     "contest_bond": 100000000000000000,
+     "decided": 34,
+     "degree": 3,
+     "funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "id": 1,
+     "last_activity": "2026-12-06T00:03:19Z",
+     "max_nominees": 12,
+     "nominees": 12,
+     "opened_at": "2026-12-05T23:37:44Z",
+     "pending": 0,
+     "phase": "judging",
+     "pool": 5000000000000000000,
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "seed": 70,
+     "split": 0,
+     "title": "GenLayer newcomer docs, study round"
+    },
+    {
+     "appeal_window": 300,
+     "both_orders": true,
+     "comparisons": 0,
+     "contest_bond": 100000000000000000,
+     "decided": 0,
+     "degree": 2,
+     "funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "id": 2,
+     "last_activity": "2026-12-06T00:04:09Z",
+     "max_nominees": 3,
+     "nominees": 0,
+     "opened_at": "2026-12-06T00:04:09Z",
+     "pending": 0,
+     "phase": "nominating",
+     "pool": 300000000000000000,
+     "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+     "seed": 71,
+     "split": 0,
+     "title": "Retro controls: identical pair and empty page"
+    }
+   ]
+  },
+  "study.comparisons.before_retry": {
+   "at": "2026-12-06T00:08:11Z",
+   "method": "get_comparisons",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "a": 5,
+     "b": 2,
+     "contest_reason": "A gives runnable contract examples and covers payable methods, value flow, and pitfalls for contract developers, while B covers validator and delegator unstaking, which is not aimed at contract developers.",
+     "contested": true,
+     "fp_a": "03d7c6b8",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-05T23:39:34Z",
+     "leg": 0,
+     "reason": "Contribution B provides clear, runnable code examples and explanations for developers writing Intelligent Contracts, perfectly matching the rubric criteria.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-05T23:39:53Z",
+     "leg": 1,
+     "reason": "A provides runnable Intelligent Contract examples and clear guidance on payable methods, value transfers, and balances; B targets validators/delegators, not contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 2,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:43:32Z",
+     "leg": 2,
+     "reason": "Contribution A provides clear, runnable code, step-by-step explanations, and error callouts for newcomers writing Intelligent Contracts, whereas B is too brief and technical.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 4,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-05T23:44:32Z",
+     "leg": 3,
+     "reason": "B gives clear, runnable developer examples for receiving/sending GEN, balances, payable pitfalls, and Studio caveats; A is a narrow randomness snippet with little step-by-step guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 4,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-05T23:44:46Z",
+     "leg": 4,
+     "reason": "B offers installation steps, actionable testing examples, mocking, revert checks, and consensus testing, while A only addresses randomness without a complete contract workflow.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:45:33Z",
+     "leg": 5,
+     "reason": "A provides a complete, runnable pytest testing guide with fixtures, cheatcodes, and mocking examples that address newcomer pitfalls; B is a terse, incomplete snippet with no runnable contract example.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 1,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-05T23:46:33Z",
+     "leg": 6,
+     "reason": "Contribution A provides a clear, runnable guide for testing Intelligent Contracts using pytest, complete with installation steps, fixtures, cheatcodes, and newcomer-friendly explanations.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 7,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-05T23:46:51Z",
+     "leg": 7,
+     "reason": "Provides clear step-by-step testing setup, deployment with fixtures, and common pitfalls for newcomers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 0,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "e53666ec",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-05T23:47:32Z",
+     "leg": 8,
+     "reason": "A provides runnable, correct examples with step-by-step explanations and covers newcomer pitfalls like non-deterministic block constraints; B is terse reference material with questionable annotations and no guidance.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 7,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "e53666ec",
+     "judged_at": "2026-12-05T23:48:33Z",
+     "leg": 9,
+     "reason": "Contribution B provides a clear, runnable beginner tutorial for writing a first GenLayer contract using non-deterministic blocks and web rendering, perfectly matching the rubric.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 0,
+     "b": 8,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "e53666ec",
+     "fp_b": "0d2adbb9",
+     "judged_at": "2026-12-05T23:48:52Z",
+     "leg": 10,
+     "reason": "A is a runnable first-contract tutorial with a full example and explanations of non-deterministic blocks and common pitfalls. B documents an unimplemented RPC method, which is of little use to a new contract developer.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 8,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0d2adbb9",
+     "fp_b": "e53666ec",
+     "judged_at": "2026-12-05T23:49:15Z",
+     "leg": 11,
+     "reason": "B is a runnable first-contract tutorial with newcomer pitfalls; A documents an unimplemented JSON-RPC method aimed at node operators, not contract developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 8,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0d2adbb9",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:50:14Z",
+     "leg": 12,
+     "reason": "Contribution A provides a runnable example and clear step-by-step usage for a contract developer, while B targets node operators with hardware requirements.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 10,
+     "b": 8,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "0d2adbb9",
+     "judged_at": "2026-12-05T23:50:45Z",
+     "leg": 13,
+     "reason": "Contribution A is for node operators, while Contribution B provides technical API documentation and a runnable cURL example for developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 10,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:51:15Z",
+     "leg": 14,
+     "reason": "Both target node operators/validators, not contract developers; A at least gives concrete GenVM software prerequisites, while B is partnership marketing.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 11,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:52:15Z",
+     "leg": 15,
+     "reason": "Contribution A discusses AI inference for Intelligent Contracts, whereas Contribution B focuses entirely on node operator hardware requirements, which is explicitly excluded by the rubric.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:52:58Z",
+     "leg": 16,
+     "reason": "B at least connects AI inference to Intelligent Contracts, while A exclusively addresses node operations; neither provides runnable examples or contract development guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 11,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-05T23:53:21Z",
+     "leg": 17,
+     "reason": "Neither teaches contract development, but A is at least a partner page about inference models that could help developers; B is node operator release notes, which the rubric explicitly excludes.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-05T23:54:20Z",
+     "leg": 18,
+     "reason": "B offers contract-interaction examples and mistake warnings, giving developers more practical help than A\u2019s node-operator release notes, though neither teaches writing, testing, or deploying Intelligent Contracts.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 6,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-05T23:54:57Z",
+     "leg": 19,
+     "reason": "Contribution A targets developers writing and interacting with smart contracts, whereas Contribution B is entirely focused on node operators and infrastructure updates.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 6,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:55:20Z",
+     "leg": 20,
+     "reason": "B teaches a newcomer to write, test, and deploy a working Intelligent Contract with runnable code and clear explanation; A targets node operators/validators, not contract developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-05T23:56:10Z",
+     "leg": 21,
+     "reason": "A provides a complete Intelligent Contract example, explains consensus and state updates, outlines deployment and interaction, and addresses nondeterministic-output mistakes; B covers staking operations instead.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 5,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "03d7c6b8",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:56:33Z",
+     "leg": 22,
+     "reason": "B provides a complete Intelligent Contract example, explains execution and consensus, and warns against exact-match LLM validation; A addresses staking rather than contract development.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-05T23:57:04Z",
+     "leg": 23,
+     "reason": "Contribution A provides a correct, runnable Intelligent Contract example with explanations and newcomer mistakes, whereas Contribution B covers staking for node operators.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 4,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:57:59Z",
+     "leg": 24,
+     "reason": "A gives contract developers a runnable seed-acquisition example and explains the pitfall of nondeterministic randomness, while B is partnership material aimed at validators, not contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 11,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:58:27Z",
+     "leg": 25,
+     "reason": "B explains a relevant Intelligent Contract pattern and provides runnable Python code, while A targets validator infrastructure and offers no contract development, testing, or deployment guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:58:54Z",
+     "leg": 26,
+     "reason": "A provides a complete runnable Intelligent Contract example with step-by-step explanation and newcomer pitfalls; B is node-operator hardware documentation, which the rubric excludes.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 10,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:59:45Z",
+     "leg": 27,
+     "reason": "B provides a complete contract example, explains execution and consensus, and warns against exact-match LLM validation; A addresses validator hardware rather than contract development.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 6,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-06T00:00:11Z",
+     "leg": 28,
+     "reason": "A provides concrete Solidity examples and step-by-step staking operations, though neither covers writing, testing, or deploying GenLayer Intelligent Contracts.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 5,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "03d7c6b8",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-06T00:00:45Z",
+     "leg": 29,
+     "reason": "Contribution B provides concrete, runnable Solidity code examples for interacting with GenLayer contracts, whereas Contribution A lacks code snippets.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-06T00:01:39Z",
+     "leg": 30,
+     "reason": "Provides clear, runnable examples and step-by-step guidance for testing contracts, covering common newcomer pitfalls, directly aiding contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-06T00:02:03Z",
+     "leg": 31,
+     "reason": "Contribution B provides clear, runnable testing examples and step-by-step guidance specifically tailored for developers writing Intelligent Contracts on GenLayer.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 7,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:02:34Z",
+     "leg": 32,
+     "reason": "B better supports newcomers with concrete value-transfer examples, funding instructions, and failure warnings, while A omits necessary imports and provides inconsistent return annotations.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 2,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-06T00:03:19Z",
+     "leg": 33,
+     "reason": "Contribution A provides comprehensive, practical guidance on value transfers with runnable examples and mistakes to avoid, aligning well with the newcomer rubric.",
+     "state": "decided",
+     "winner": "A"
+    }
+   ]
+  },
+  "control.comparisons.before_retry": {
+   "at": "2026-12-06T00:08:16Z",
+   "method": "get_comparisons",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "a": 2,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "811c9dc5",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:05:14Z",
+     "leg": 0,
+     "reason": "Contribution A is an empty page, so it offers nothing. Contribution B gives runnable payable-contract examples, explains how value flows, and covers common newcomer pitfalls, so it clearly helps a new contract developer.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T00:05:46Z",
+     "leg": 1,
+     "reason": "A provides concrete contract examples and explains payable methods, transfer timing, failure behavior, balances, and funding; B offers no developer guidance.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T00:06:09Z",
+     "leg": 2,
+     "reason": "Contribution A provides a clear, code-backed explanation of value transfers for developers, whereas Contribution B is entirely empty.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 2,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "811c9dc5",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:06:36Z",
+     "leg": 3,
+     "reason": "B provides runnable, correct code examples with clear explanations covering pitfalls, while A is an empty page with no developer value.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:07:04Z",
+     "leg": 4,
+     "reason": "The shown texts are identical, so both equally satisfy the rubric; A is chosen arbitrarily.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 0,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:07:27Z",
+     "leg": 5,
+     "reason": "The shown texts are identical, so A wins only as a required tie-break; both provide value-transfer examples and pitfalls but lack testing and deployment walkthroughs.",
+     "state": "decided",
+     "winner": "A"
+    }
+   ]
+  },
+  "study.get_round": {
+   "at": "2026-12-06T00:14:38Z",
+   "method": "get_round",
+   "args": [
+    1
+   ],
+   "value": {
+    "appeal_window": 300,
+    "both_orders": true,
+    "comparisons": 34,
+    "contest_bond": 100000000000000000,
+    "decided": 34,
+    "degree": 3,
+    "funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+    "id": 1,
+    "last_activity": "2026-12-06T00:07:59Z",
+    "max_nominees": 12,
+    "nominees": 12,
+    "opened_at": "2026-12-05T23:37:44Z",
+    "pending": 0,
+    "phase": "settled",
+    "pool": 5100000000000000000,
+    "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    "seed": 70,
+    "split": 0,
+    "title": "GenLayer newcomer docs, study round"
+   }
+  },
+  "study.get_nominees": {
+   "at": "2026-12-06T00:14:49Z",
+   "method": "get_nominees",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "index": 0,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0xdf8605EeD1Ed848c987264CAbDF65a67ea9C17F4",
+     "payout": 1101793227588765598,
+     "score": 8,
+     "score_reason": "Correct, runnable examples with clear step-by-step explanation and good coverage of newcomer mistakes (eq_principle requirement, storage limits), though the shown portion lacks testing and deployment steps.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx"
+    },
+    {
+     "index": 1,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x21e3C9b175949A2b4ed90fb5e155Fd32247A3273",
+     "payout": 1001898635791054364,
+     "score": 9,
+     "score_reason": "Excellent, runnable examples and clear step-by-step guidance on testing. It specifically addresses common developer needs like mocking non-deterministic calls and managing state.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx"
+    },
+    {
+     "index": 2,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x8b1adBa3ccfA2757D4823aBf1F153Cb367B9eE64",
+     "payout": 1081631184385657687,
+     "score": 8,
+     "score_reason": "Provides clear, runnable code examples and covers important developer pitfalls regarding value flow and balance reading, but lacks a full end-to-end deployment guide.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx"
+    },
+    {
+     "index": 3,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x17846BDBB4032aAdF8db1211f7Cc610afE74Ff21",
+     "payout": 1205665318622106381,
+     "score": 7,
+     "score_reason": "Provides a complete minimal contract and clear consensus explanation, but lacks actionable deployment tooling, runnable tests, and troubleshooting; claims of different output on every call are overstated.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx"
+    },
+    {
+     "index": 4,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x42DBd3047393f48feA31261ff7cBc7E9D81Ede9b",
+     "payout": 148708152436758001,
+     "score": 3,
+     "score_reason": "Explains a relevant randomness pitfall and provides a seed helper, but lacks a complete contract, seeded randomness usage, testing, deployment, or step-by-step newcomer guidance.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx"
+    },
+    {
+     "index": 5,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x471ec34a6637c6Cd9cC94dD72330e2745BDdBa12",
+     "payout": 28230307881008206,
+     "score": 1,
+     "score_reason": "The contribution covers staking and unstaking for validators and delegators, rather than helping new developers write, test, and deploy Intelligent Contracts.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx"
+    },
+    {
+     "index": 6,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0xcaFf018e63cDC84586F1b911A238f2789D816251",
+     "payout": 197569153891638648,
+     "score": 3,
+     "score_reason": "Provides useful staking API snippets and common mistakes, but lacks full runnable contract examples, testing, and deployment guidance for new GenLayer developers.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx"
+    },
+    {
+     "index": 7,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x129f2320E0A8ED31FDB6bFf623dF6558e6309A9B",
+     "payout": 48534389834461742,
+     "score": 3,
+     "score_reason": "Provides focused dataclass examples, but missing imports and unclear return types undermine runnable correctness; no testing, deployment instructions, or beginner troubleshooting are provided.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx"
+    },
+    {
+     "index": 8,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0xE72d5e5200d4566Dbe4935bb8023a345eb830E47",
+     "payout": 189255465411520769,
+     "score": 1,
+     "score_reason": "It documents a node-level RPC failure rather than a runnable contract workflow, so it barely helps a new contract developer.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx"
+    },
+    {
+     "index": 9,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x1BBd365fCB0006ADFca2dC990e9286935b9674D8",
+     "payout": 9551352531669812,
+     "score": 1,
+     "score_reason": "This is node operator release notes about health endpoints and metrics, not guidance for developers writing or deploying Intelligent Contracts.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx"
+    },
+    {
+     "index": 10,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x4eF6501E3aeB2c3a7eBFfadd833b819D6982C467",
+     "payout": 39010953134171043,
+     "score": 1,
+     "score_reason": "This covers validator node system requirements for operators, not how a new developer can write, test, or deploy an Intelligent Contract.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx"
+    },
+    {
+     "index": 11,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x8510AeCDd7403ADa6EFeb2eDb4857F2CD80509DC",
+     "payout": 48151858491187749,
+     "score": 1,
+     "score_reason": "This partner overview targets validators and provides no runnable contract examples, development steps, testing or deployment guidance, or explanations of common newcomer mistakes.",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx"
+    }
+   ]
+  },
+  "study.get_comparisons": {
+   "at": "2026-12-06T00:14:50Z",
+   "method": "get_comparisons",
+   "args": [
+    1
+   ],
+   "value": [
+    {
+     "a": 5,
+     "b": 2,
+     "contest_reason": "A gives runnable contract examples and covers payable methods, value flow, and pitfalls for contract developers, while B covers validator and delegator unstaking, which is not aimed at contract developers.",
+     "contested": true,
+     "fp_a": "03d7c6b8",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-05T23:39:34Z",
+     "leg": 0,
+     "reason": "Contribution B provides clear, runnable code examples and explanations for developers writing Intelligent Contracts, perfectly matching the rubric criteria.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-05T23:39:53Z",
+     "leg": 1,
+     "reason": "A provides runnable Intelligent Contract examples and clear guidance on payable methods, value transfers, and balances; B targets validators/delegators, not contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 2,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:43:32Z",
+     "leg": 2,
+     "reason": "Contribution A provides clear, runnable code, step-by-step explanations, and error callouts for newcomers writing Intelligent Contracts, whereas B is too brief and technical.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 4,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-05T23:44:32Z",
+     "leg": 3,
+     "reason": "B gives clear, runnable developer examples for receiving/sending GEN, balances, payable pitfalls, and Studio caveats; A is a narrow randomness snippet with little step-by-step guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 4,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-05T23:44:46Z",
+     "leg": 4,
+     "reason": "B offers installation steps, actionable testing examples, mocking, revert checks, and consensus testing, while A only addresses randomness without a complete contract workflow.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:45:33Z",
+     "leg": 5,
+     "reason": "A provides a complete, runnable pytest testing guide with fixtures, cheatcodes, and mocking examples that address newcomer pitfalls; B is a terse, incomplete snippet with no runnable contract example.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 1,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-05T23:46:33Z",
+     "leg": 6,
+     "reason": "Contribution A provides a clear, runnable guide for testing Intelligent Contracts using pytest, complete with installation steps, fixtures, cheatcodes, and newcomer-friendly explanations.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 7,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-05T23:46:51Z",
+     "leg": 7,
+     "reason": "Provides clear step-by-step testing setup, deployment with fixtures, and common pitfalls for newcomers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 0,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "e53666ec",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-05T23:47:32Z",
+     "leg": 8,
+     "reason": "A provides runnable, correct examples with step-by-step explanations and covers newcomer pitfalls like non-deterministic block constraints; B is terse reference material with questionable annotations and no guidance.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 7,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "e53666ec",
+     "judged_at": "2026-12-05T23:48:33Z",
+     "leg": 9,
+     "reason": "Contribution B provides a clear, runnable beginner tutorial for writing a first GenLayer contract using non-deterministic blocks and web rendering, perfectly matching the rubric.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 0,
+     "b": 8,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "e53666ec",
+     "fp_b": "0d2adbb9",
+     "judged_at": "2026-12-05T23:48:52Z",
+     "leg": 10,
+     "reason": "A is a runnable first-contract tutorial with a full example and explanations of non-deterministic blocks and common pitfalls. B documents an unimplemented RPC method, which is of little use to a new contract developer.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 8,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0d2adbb9",
+     "fp_b": "e53666ec",
+     "judged_at": "2026-12-05T23:49:15Z",
+     "leg": 11,
+     "reason": "B is a runnable first-contract tutorial with newcomer pitfalls; A documents an unimplemented JSON-RPC method aimed at node operators, not contract developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 8,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0d2adbb9",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:50:14Z",
+     "leg": 12,
+     "reason": "Contribution A provides a runnable example and clear step-by-step usage for a contract developer, while B targets node operators with hardware requirements.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 10,
+     "b": 8,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "0d2adbb9",
+     "judged_at": "2026-12-05T23:50:45Z",
+     "leg": 13,
+     "reason": "Contribution A is for node operators, while Contribution B provides technical API documentation and a runnable cURL example for developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 10,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:51:15Z",
+     "leg": 14,
+     "reason": "Both target node operators/validators, not contract developers; A at least gives concrete GenVM software prerequisites, while B is partnership marketing.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 11,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:52:15Z",
+     "leg": 15,
+     "reason": "Contribution A discusses AI inference for Intelligent Contracts, whereas Contribution B focuses entirely on node operator hardware requirements, which is explicitly excluded by the rubric.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:52:58Z",
+     "leg": 16,
+     "reason": "B at least connects AI inference to Intelligent Contracts, while A exclusively addresses node operations; neither provides runnable examples or contract development guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 11,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-05T23:53:21Z",
+     "leg": 17,
+     "reason": "Neither teaches contract development, but A is at least a partner page about inference models that could help developers; B is node operator release notes, which the rubric explicitly excludes.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-05T23:54:20Z",
+     "leg": 18,
+     "reason": "B offers contract-interaction examples and mistake warnings, giving developers more practical help than A\u2019s node-operator release notes, though neither teaches writing, testing, or deploying Intelligent Contracts.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 6,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-05T23:54:57Z",
+     "leg": 19,
+     "reason": "Contribution A targets developers writing and interacting with smart contracts, whereas Contribution B is entirely focused on node operators and infrastructure updates.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 6,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:55:20Z",
+     "leg": 20,
+     "reason": "B teaches a newcomer to write, test, and deploy a working Intelligent Contract with runnable code and clear explanation; A targets node operators/validators, not contract developers.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-05T23:56:10Z",
+     "leg": 21,
+     "reason": "A provides a complete Intelligent Contract example, explains consensus and state updates, outlines deployment and interaction, and addresses nondeterministic-output mistakes; B covers staking operations instead.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 5,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "03d7c6b8",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:56:33Z",
+     "leg": 22,
+     "reason": "B provides a complete Intelligent Contract example, explains execution and consensus, and warns against exact-match LLM validation; A addresses staking rather than contract development.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-05T23:57:04Z",
+     "leg": 23,
+     "reason": "Contribution A provides a correct, runnable Intelligent Contract example with explanations and newcomer mistakes, whereas Contribution B covers staking for node operators.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 4,
+     "b": 11,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "dfce2978",
+     "fp_b": "b2b270b5",
+     "judged_at": "2026-12-05T23:57:59Z",
+     "leg": 24,
+     "reason": "A gives contract developers a runnable seed-acquisition example and explains the pitfall of nondeterministic randomness, while B is partnership material aimed at validators, not contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 11,
+     "b": 4,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "b2b270b5",
+     "fp_b": "dfce2978",
+     "judged_at": "2026-12-05T23:58:27Z",
+     "leg": 25,
+     "reason": "B explains a relevant Intelligent Contract pattern and provides runnable Python code, while A targets validator infrastructure and offers no contract development, testing, or deployment guidance.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 3,
+     "b": 10,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "1d4db130",
+     "fp_b": "a5783094",
+     "judged_at": "2026-12-05T23:58:54Z",
+     "leg": 26,
+     "reason": "A provides a complete runnable Intelligent Contract example with step-by-step explanation and newcomer pitfalls; B is node-operator hardware documentation, which the rubric excludes.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 10,
+     "b": 3,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "a5783094",
+     "fp_b": "1d4db130",
+     "judged_at": "2026-12-05T23:59:45Z",
+     "leg": 27,
+     "reason": "B provides a complete contract example, explains execution and consensus, and warns against exact-match LLM validation; A addresses validator hardware rather than contract development.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 6,
+     "b": 5,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "34ec5411",
+     "fp_b": "03d7c6b8",
+     "judged_at": "2026-12-06T00:00:11Z",
+     "leg": 28,
+     "reason": "A provides concrete Solidity examples and step-by-step staking operations, though neither covers writing, testing, or deploying GenLayer Intelligent Contracts.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 5,
+     "b": 6,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "03d7c6b8",
+     "fp_b": "34ec5411",
+     "judged_at": "2026-12-06T00:00:45Z",
+     "leg": 29,
+     "reason": "Contribution B provides concrete, runnable Solidity code examples for interacting with GenLayer contracts, whereas Contribution A lacks code snippets.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 9,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "babe3479",
+     "fp_b": "8c7e560d",
+     "judged_at": "2026-12-06T00:01:39Z",
+     "leg": 30,
+     "reason": "Provides clear, runnable examples and step-by-step guidance for testing contracts, covering common newcomer pitfalls, directly aiding contract developers.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 9,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "8c7e560d",
+     "fp_b": "babe3479",
+     "judged_at": "2026-12-06T00:02:03Z",
+     "leg": 31,
+     "reason": "Contribution B provides clear, runnable testing examples and step-by-step guidance specifically tailored for developers writing Intelligent Contracts on GenLayer.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 7,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "0eba0fd2",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:02:34Z",
+     "leg": 32,
+     "reason": "B better supports newcomers with concrete value-transfer examples, funding instructions, and failure warnings, while A omits necessary imports and provides inconsistent return annotations.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 2,
+     "b": 7,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "0eba0fd2",
+     "judged_at": "2026-12-06T00:03:19Z",
+     "leg": 33,
+     "reason": "Contribution A provides comprehensive, practical guidance on value transfers with runnable examples and mistakes to avoid, aligning well with the newcomer rubric.",
+     "state": "decided",
+     "winner": "A"
+    }
+   ]
+  },
+  "study.get_standings": {
+   "at": "2026-12-06T00:14:50Z",
+   "method": "get_standings",
+   "args": [
+    1
+   ],
+   "value": {
+    "projected": [
+     1101793227588765598,
+     1001898635791054364,
+     1081631184385657687,
+     1205665318622106381,
+     148708152436758001,
+     28230307881008206,
+     197569153891638648,
+     48534389834461742,
+     189255465411520769,
+     9551352531669812,
+     39010953134171043,
+     48151858491187749
+    ],
+    "strengths": [
+     7056673823,
+     6416877232,
+     6927541642,
+     7721945171,
+     952433633,
+     180807133,
+     1265374520,
+     310849032,
+     1212127698,
+     61173710,
+     249854115,
+     308399027
+    ]
+   }
+  },
+  "control.get_round": {
+   "at": "2026-12-06T00:14:51Z",
+   "method": "get_round",
+   "args": [
+    2
+   ],
+   "value": {
+    "appeal_window": 300,
+    "both_orders": true,
+    "comparisons": 6,
+    "contest_bond": 100000000000000000,
+    "decided": 6,
+    "degree": 2,
+    "funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+    "id": 2,
+    "last_activity": "2026-12-06T00:07:27Z",
+    "max_nominees": 3,
+    "nominees": 3,
+    "opened_at": "2026-12-06T00:04:09Z",
+    "pending": 0,
+    "phase": "settled",
+    "pool": 300000000000000000,
+    "rubric": "Fund the contribution that most helps a developer who is new to GenLayer write, test and deploy a working Intelligent Contract. Credit correct, runnable examples; clear step-by-step explanation; and coverage of the mistakes a newcomer makes. Do not credit length for its own sake, or material written for node operators, partners or token holders rather than contract developers.",
+    "seed": 71,
+    "split": 0,
+    "title": "Retro controls: identical pair and empty page"
+   }
+  },
+  "control.get_nominees": {
+   "at": "2026-12-06T00:14:52Z",
+   "method": "get_nominees",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "index": 0,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0xbf2E8eF4A75C87B86b1DfBFF6a2ddD2376011696",
+     "payout": 143326179551417057,
+     "score": -1,
+     "score_reason": "",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx"
+    },
+    {
+     "index": 1,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x26F928F01c79108B15BdC49a391179147DE1B354",
+     "payout": 143326179551417055,
+     "score": -1,
+     "score_reason": "",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/264e880c4b432e29166db62d8d6d6266b65ebfd5/pages/developers/intelligent-contracts/features/value-transfers.mdx"
+    },
+    {
+     "index": 2,
+     "nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "payee": "0x8EAaA22647A7491e13eCF657c139A111efeaCE9a",
+     "payout": 13347640897165888,
+     "score": -1,
+     "score_reason": "",
+     "url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/contributors.cmdx"
+    }
+   ]
+  },
+  "control.get_comparisons": {
+   "at": "2026-12-06T00:14:53Z",
+   "method": "get_comparisons",
+   "args": [
+    2
+   ],
+   "value": [
+    {
+     "a": 2,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "811c9dc5",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:05:14Z",
+     "leg": 0,
+     "reason": "Contribution A is an empty page, so it offers nothing. Contribution B gives runnable payable-contract examples, explains how value flows, and covers common newcomer pitfalls, so it clearly helps a new contract developer.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T00:05:46Z",
+     "leg": 1,
+     "reason": "A provides concrete contract examples and explains payable methods, transfer timing, failure behavior, balances, and funding; B offers no developer guidance.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "811c9dc5",
+     "judged_at": "2026-12-06T00:06:09Z",
+     "leg": 2,
+     "reason": "Contribution A provides a clear, code-backed explanation of value transfers for developers, whereas Contribution B is entirely empty.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 2,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "811c9dc5",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:06:36Z",
+     "leg": 3,
+     "reason": "B provides runnable, correct code examples with clear explanations covering pitfalls, while A is an empty page with no developer value.",
+     "state": "decided",
+     "winner": "B"
+    },
+    {
+     "a": 1,
+     "b": 0,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:07:04Z",
+     "leg": 4,
+     "reason": "The shown texts are identical, so both equally satisfy the rubric; A is chosen arbitrarily.",
+     "state": "decided",
+     "winner": "A"
+    },
+    {
+     "a": 0,
+     "b": 1,
+     "contest_reason": "",
+     "contested": false,
+     "fp_a": "aa4e10c9",
+     "fp_b": "aa4e10c9",
+     "judged_at": "2026-12-06T00:07:27Z",
+     "leg": 5,
+     "reason": "The shown texts are identical, so A wins only as a required tie-break; both provide value-transfer examples and pitfalls but lack testing and deployment walkthroughs.",
+     "state": "decided",
+     "winner": "A"
+    }
+   ]
+  },
+  "control.get_standings": {
+   "at": "2026-12-06T00:14:54Z",
+   "method": "get_standings",
+   "args": [
+    2
+   ],
+   "value": {
+    "projected": [
+     143326179551417057,
+     143326179551417055,
+     13347640897165888
+    ],
+    "strengths": [
+     2033461925,
+     2033461925,
+     189371681
+    ]
+   }
+  }
+ },
+ "senders": {
+  "retro-funder": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+  "retro-nominator": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+  "retro-keeper": "0xf255d9c830bce7C994b23D82A35DcDc6d59743D0",
+  "retro-contester": "0x4fD1e962feCBC3468e53fD267654E320897a1bBa"
+ },
+ "contract": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC",
+ "round_ids": {
+  "study": 1,
+  "control": 2
+ },
+ "finished_at": "2026-12-06T00:14:54Z"
+}

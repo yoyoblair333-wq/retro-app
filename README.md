@@ -85,10 +85,33 @@ legs, and an empty page must lose all four of its legs.
 | Arm | Status |
 |---|---|
 | Direct Mode (contract, consensus controls, guards) | done: `pytest` |
-| Local rehearsal of the full 63-transaction plan (synthetic pages, simulated jury) | done: [`data/rehearsal/`](data/rehearsal/). Exercises every code path; **not** evidence about validators |
-| Studionet run (63 planned, hard cap 80) | prepared, not yet run: `scripts/run_studionet.py --go` |
+| Local rehearsal of the full plan (synthetic pages, simulated jury) | done: [`data/rehearsal/`](data/rehearsal/). Exercises every code path; **not** evidence about validators |
+| Studionet run | **done**, 5 Dec 2026: 62 transactions plus one refused appeal, cap 80. Contract [`0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC`](https://explorer-studio.genlayer.com/address/0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC) |
 
-Results go to `data/studionet/results.json`; `verify.py` recomputes them from the saved receipts.
+### Studionet results ([`data/studionet/results.json`](data/studionet/results.json))
+
+| | Result | Verdict |
+|---|---|---|
+| **H1** pairwise vs absolute agreement | first-round majority agreement 34/34 pairwise and 12/12 absolute (both 100%; difference 0) | **not supported** (no difference to find: both arms hit the ceiling). Secondary, not a gate: validator vote share 94.4% agree pairwise (102 of 108 counted votes) vs 81.8% absolute (36 of 44) |
+| **H2** position bias | 1 of 17 pairs changed winner when A and B were swapped (5.9%) | **supported** (< 15%) |
+| **H3** stability with 20% of comparisons dropped | median Spearman 0.951 over 200 draws, 5th percentile 0.888 | **supported** (≥ 0.8) |
+| NC1 identical pair | X1 and X2 split 1–1 | pass |
+| NC2 empty page | the empty page lost all 4 of its legs | pass |
+
+* **Payout.** The study round settled 5.1 GEN (the 5 GEN pool plus the 0.1 GEN bond from a contest
+  that did not change the verdict) with 12 external value-transfer messages, one per payee
+  ([settle `0x93e2d48f…`](https://explorer-studio.genlayer.com/tx/0x93e2d48fbde409560c2c397419743716a1294cff22c3b9cf72fc7fa837f26789)).
+  The top four were the hello-world example (1.21 GEN), the first-contract page (1.10), the
+  value-transfers page (1.08) and the testing page (1.00). The node changelog, the unstaking page
+  and the partner page came last. `verify.py` recomputes the fit and the payout from the stored
+  comparisons and finds that they equal what the contract paid.
+* **Contest.** The swapped re-judge of study leg 0 picked the same contribution, so the verdict stood and the bond went into the pool.
+* **Network appeal.** Studionet refused to appeal a decided comparison (`CanNotAppeal`; `can_appeal` is
+  false and the appeal quote is refused). One appeal transaction was sent and reverted. The
+  page's Appeal button works only where the network accepts an appeal; the contract-level contest works anywhere.
+* The payees are fixed addresses that nobody holds a key for, and the GEN is studionet GEN.
+
+`verify.py` recomputes every number above from the saved receipts and reads. The page shows the run read-only at `?saved=studionet`.
 
 ## Files
 

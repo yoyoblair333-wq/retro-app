@@ -244,6 +244,17 @@ class Runner:
             if self.sent() >= MAX_TX:
                 raise SystemExit(f"transaction cap {MAX_TX} reached before {name}")
             target = self.step(leg_step)["tx"]
+            if not retry(lambda: self.c.can_appeal(transaction_id=target), tries=3):
+                # Studionet answered CanNotAppeal for this decided comparison. The first attempt (before
+                # this check existed) sent one appeal that reverted on the EVM side: it is recorded here.
+                s = {"name": name, "role": "retro-contester", "tx": None, "appealed_tx": target,
+                     "result_name": "NOT_APPEALABLE", "can_appeal": False, "sent_at": now(),
+                     "reverted_evm_tx": "0xd63b37d8c7fb8860d65683c46af00f061c76ec50b80963c05867b76370e30e8d",
+                     "error": "Appeal reverted: CanNotAppeal (gen_estimateLatestAppealCharge also refused)"}
+                self.d["steps"].append(s)
+                self.save()
+                print(f"{name:<22} not appealable (CanNotAppeal); recorded", flush=True)
+                return s
             try:
                 q = retry(lambda: self.c.get_appeal_quote(transaction_id=target), tries=3)
             except Exception as e:  # noqa: BLE001

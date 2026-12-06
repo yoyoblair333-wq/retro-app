@@ -53,7 +53,7 @@ def winner_of(c):
     return c["a"] if c["winner"] == "A" else c["b"]
 
 
-def analyze(run):
+def analyze(run, folder=None):
     steps = {s["name"]: s for s in run["steps"]}
     reads = {k: v["value"] for k, v in run["reads"].items()}
     out = {"transactions": len(run["steps"]), "cap": run.get("max_tx")}
@@ -134,16 +134,29 @@ def analyze(run):
     out["contest_leg_0"] = {"state": c0.get("state"), "contested": c0.get("contested"),
                             "returned": (steps.get("study.contest.0") or {}).get("returned")}
     ap = steps.get("study.appeal.1") or {}
-    out["network_appeal_leg_1"] = {k: ap.get(k) for k in ("tx", "appealed_tx", "value", "after") if k in ap}
+    out["network_appeal_leg_1"] = {k: ap.get(k) for k in ("tx", "appealed_tx", "value", "after", "result_name", "error", "reverted_evm_tx") if k in ap}
     out["settle"] = {k: {"result_name": (steps.get(k) or {}).get("result_name"),
-                         "returned": (steps.get(k) or {}).get("returned")} for k in ("study.settle", "control.settle")}
+                         "returned": (steps.get(k) or {}).get("returned"),
+                         "external_messages": settle_messages(folder, (steps.get(k) or {}).get("tx"))}
+                  for k in ("study.settle", "control.settle")}
     return out
+
+
+def settle_messages(folder, tx):
+    """Value-transfer messages the settle transaction emitted, from its saved receipt (if any)."""
+    if not folder or not tx:
+        return None
+    path = os.path.join(folder, "receipts", tx + ".json")
+    if not os.path.exists(path):
+        return None
+    msgs = json.load(open(path)).get("messages")
+    return len(msgs) if isinstance(msgs, list) else None
 
 
 def main():
     folder = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "data", "studionet")
     run = json.load(open(os.path.join(folder, "run.json")))
-    out = analyze(run)
+    out = analyze(run, folder)
     with open(os.path.join(folder, "results.json"), "w") as f:
         json.dump(out, f, indent=1, sort_keys=True)
         f.write("\n")

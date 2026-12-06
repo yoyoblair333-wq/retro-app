@@ -1,0 +1,122 @@
+{
+ "H1": {
+  "absolute": {
+   "agreed_first_round": 12,
+   "n": 12,
+   "rate": 1.0,
+   "vote_share": 0.8181818181818182,
+   "votes_agree": 36,
+   "votes_disagree": 8
+  },
+  "difference": 0.0,
+  "fisher_one_sided_p": 1.0,
+  "pairwise": {
+   "agreed_first_round": 34,
+   "n": 34,
+   "rate": 1.0,
+   "vote_share": 0.9444444444444444,
+   "votes_agree": 102,
+   "votes_disagree": 6
+  },
+  "verdict": "not supported"
+ },
+ "H2": {
+  "changed": 1,
+  "pairs_counted": 17,
+  "share": 0.058823529411764705,
+  "verdict": "supported"
+ },
+ "H3": {
+  "draws": 200,
+  "dropped_per_draw": 7,
+  "legs": 34,
+  "median_spearman": 0.951048951048951,
+  "p05_spearman": 0.8881118881118881,
+  "verdict": "supported"
+ },
+ "NC1_identical_pair": {
+  "legs": 2,
+  "pass": true,
+  "x1_wins": 1,
+  "x2_wins": 1
+ },
+ "NC2_empty_page": {
+  "empty_wins": 0,
+  "legs": 4,
+  "pass": true
+ },
+ "cap": 80,
+ "contest_leg_0": {
+  "contested": true,
+  "returned": "\"stands\"",
+  "state": "decided"
+ },
+ "fit": {
+  "matches_contract_payouts": true,
+  "matches_contract_standings": true,
+  "paid_sum": 5100000000000000000,
+  "payouts": [
+   1101793227588765598,
+   1001898635791054364,
+   1081631184385657687,
+   1205665318622106381,
+   148708152436758001,
+   28230307881008206,
+   197569153891638648,
+   48534389834461742,
+   189255465411520769,
+   9551352531669812,
+   39010953134171043,
+   48151858491187749
+  ],
+  "pool": 5100000000000000000,
+  "ranking": [
+   3,
+   0,
+   2,
+   1,
+   6,
+   8,
+   4,
+   7,
+   11,
+   10,
+   5,
+   9
+  ],
+  "strengths": [
+   7056673823,
+   6416877232,
+   6927541642,
+   7721945171,
+   952433633,
+   180807133,
+   1265374520,
+   310849032,
+   1212127698,
+   61173710,
+   249854115,
+   308399027
+  ]
+ },
+ "network_appeal_leg_1": {
+  "appealed_tx": "0x266f38590f11e1692308522f27cbdb4d130600710f144ae220c75e8578c8fa25",
+  "error": "Appeal reverted: CanNotAppeal (gen_estimateLatestAppealCharge also refused)",
+  "result_name": "NOT_APPEALABLE",
+  "reverted_evm_tx": "0xd63b37d8c7fb8860d65683c46af00f061c76ec50b80963c05867b76370e30e8d",
+  "tx": null
+ },
+ "settle": {
+  "control.settle": {
+   "external_messages": 3,
+   "result_name": "MAJORITY_AGREE",
+   "returned": "[143326179551417057,143326179551417055,13347640897165888]"
+  },
+  "study.settle": {
+   "external_messages": 12,
+   "result_name": "MAJORITY_AGREE",
+   "returned": "[1101793227588765598,1001898635791054364,1081631184385657687,1205665318622106381,148708152436758001,28230307881008206,197569153891638648,48534389834461742,189255465411520769,9551352531669812,39010953134171043,48151858491187749]"
+  }
+ },
+ "transactions": 63
+}

@@ -17,6 +17,14 @@ Details the pre-registration left open, fixed before any studionet transaction:
 5. **TreeMap key type.** `genvm-lint` 0.11.0 requires a comparable key type, so rounds are keyed by
    `u32` rather than `u64`. This changes no rule.
 
+During the studionet run:
+
+6. **The network appeal of study leg 1 was refused.** Right after leg 1 was decided, studionet's
+   appeal quote answered `CanNotAppeal` and the appeal transaction reverted on the EVM side
+   (`0xd63b37d8…0e8d`, recorded in the run as `reverted_evm_tx`). The run script was then changed
+   to check `can_appeal` first and record a refusal instead of sending. It counts against the cap
+   as one step. The other 62 planned transactions ran as planned. No comparison needed a retry.
+
 Observed while testing, reported rather than changed:
 
 * **The fit stops at 100 iterations by rule.** On 12-contribution rounds shaped like the study's,

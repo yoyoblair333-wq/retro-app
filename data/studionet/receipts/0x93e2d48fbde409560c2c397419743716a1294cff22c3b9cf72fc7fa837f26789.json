@@ -1,0 +1,1932 @@
+{
+ "activator": "0x6DC61b906F74F44612c5545b0b79486133B3556d",
+ "appeal_validators_timeout": false,
+ "consensus_data": {
+  "leader_receipt": [
+   {
+    "calldata": {
+     "readable": "{\"\":\"settle\",\"args\":[1]}"
+    },
+    "eq_outputs": {},
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "fee_policy_snapshot": {
+      "bootloader_overhead": 60000,
+      "calldata_gas_per_byte": 16,
+      "default_external_gas_limit": 500000,
+      "enforce_v06_submission_config": 1,
+      "extra_exec_gas": 210000,
+      "fixed_message_reveal_gas": 100000,
+      "fixed_propose_receipt_gas": 210000,
+      "gas_per_changed_slot": 1000,
+      "gen_per_time_unit": 1,
+      "intrinsic_gas": 21000,
+      "max_allocated_messages": 20,
+      "max_allocation_tree_depth": 5,
+      "max_commit_timeunits": 600,
+      "max_eq_outputs_bytes": 0,
+      "max_messages_per_tx": 0,
+      "max_propose_timeunits": 600,
+      "max_submitted_messages_bytes": 0,
+      "min_commit_timeunits": 30,
+      "min_external_gas_limit": 0,
+      "min_propose_timeunits": 30,
+      "receipt_gas_price": 250000000,
+      "receipt_wrapper_bytes": 1024,
+      "storage_unit_price": 250000000,
+      "time_unit_overlay_bps": 1500
+     },
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "leader",
+    "result": {
+     "payload": {
+      "readable": "[1101793227588765598,1001898635791054364,1081631184385657687,1205665318622106381,148708152436758001,28230307881008206,197569153891638648,48534389834461742,189255465411520769,9551352531669812,39010953134171043,48151858491187749]"
+     },
+     "status": "return"
+    },
+    "vote": null
+   },
+   {
+    "calldata": {
+     "readable": "{\"\":\"settle\",\"args\":[1]}"
+    },
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "result": {
+     "payload": {
+      "readable": "[1101793227588765598,1001898635791054364,1081631184385657687,1205665318622106381,148708152436758001,28230307881008206,197569153891638648,48534389834461742,189255465411520769,9551352531669812,39010953134171043,48151858491187749]"
+     },
+     "status": "return"
+    },
+    "vote": "agree"
+   }
+  ],
+  "validators": [
+   {
+    "execution_result": "ERROR",
+    "genvm_result": {
+     "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED",
+     "raw_error": {
+      "causes": [
+       "VALIDATOR_QUORUM_REACHED"
+      ],
+      "fatal": false
+     },
+     "stderr": "Validator execution cancelled after quorum",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "idle"
+   },
+   {
+    "execution_result": "ERROR",
+    "genvm_result": {
+     "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED",
+     "raw_error": {
+      "causes": [
+       "VALIDATOR_QUORUM_REACHED"
+      ],
+      "fatal": false
+     },
+     "stderr": "Validator execution cancelled after quorum",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "idle"
+   },
+   {
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "agree"
+   },
+   {
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": 180208800000000,
+      "message_fee": 1800000000000000,
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "agree"
+   }
+  ],
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  }
+ },
+ "created_at": "2026-12-06T00:13:50.429782+00:00",
+ "data": {
+  "calldata": {
+   "readable": "{\"\":\"settle\",\"args\":[1]}"
+  },
+  "fee_accounting": {
+   "activation_prices_locked": true,
+   "active_message_generation": {
+    "acceptanceDispatchRequired": true,
+    "acceptanceDispatched": true,
+    "messages": [
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0xdf8605EeD1Ed848c987264CAbDF65a67ea9C17F4",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "1101793227588765598"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x21e3C9b175949A2b4ed90fb5e155Fd32247A3273",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "1001898635791054364"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x8b1adBa3ccfA2757D4823aBf1F153Cb367B9eE64",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "1081631184385657687"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x17846BDBB4032aAdF8db1211f7Cc610afE74Ff21",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "1205665318622106381"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x42DBd3047393f48feA31261ff7cBc7E9D81Ede9b",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "148708152436758001"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x471ec34a6637c6Cd9cC94dD72330e2745BDdBa12",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "28230307881008206"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0xcaFf018e63cDC84586F1b911A238f2789D816251",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "197569153891638648"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x129f2320E0A8ED31FDB6bFf623dF6558e6309A9B",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "48534389834461742"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0xE72d5e5200d4566Dbe4935bb8023a345eb830E47",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "189255465411520769"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x1BBd365fCB0006ADFca2dC990e9286935b9674D8",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "9551352531669812"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x4eF6501E3aeB2c3a7eBFfadd833b819D6982C467",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "39010953134171043"
+     },
+     {
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "data": "0x",
+      "declaredBudget": 0,
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "gasUsed": 0,
+      "messageType": 0,
+      "onAcceptance": false,
+      "recipient": "0x8510AeCDd7403ADa6EFeb2eDb4857F2CD80509DC",
+      "saltNonce": 0,
+      "useBalance": false,
+      "value": "48151858491187749"
+     }
+    ],
+    "novelty": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "occurrences": [
+     "0x8e307d987dc9a39e22d40c858192748beada59e56853a2b6e674323faf9b8f4d",
+     "0x41f17fff01ac5ae28b67696b6da55954d2027ee5ca987932cab278361bcf5a97",
+     "0x9464e2a2eb46d3348d6017366ee1184a8eac3e074dd4fbbe41337c61cd097e69",
+     "0xa9dfea4b73012dc3f9366f1c61eae7d32bd4ff5322d7a2d5b80af6a27007f21c",
+     "0xf983ab30a54ce88b452e9a6c93567a4d58593e800e21a75428376112eab7d8e5",
+     "0xaaddfdbc30903b63d597d948279e4c277201865c9747467ab9232b9e08080cfe",
+     "0xd16730d2c77114d3f0da7ded3b24240248b68cdc1238cf3909e59cfa3dbb2077",
+     "0x682221c1eeb63c3339e6b6f760ddc2de42449ff9ef6a7a330a51a3a53789f388",
+     "0x21d42833898b8650c6e30f289538e7d3af8eabe2f98a4a8d681fcee52d95091b",
+     "0xec1d4394724e036c1f24ef1a134f3bde0382c26a58f17feac1dc77cf28839ad6",
+     "0x61780ba98babca9be74bd6cddee92f1eb014ebe176616decf5404392cf9aa538",
+     "0x4d5db47c9b6ceb5c7b00e487893c21a35d11260393c7c6c1b433fe768a4aa56e"
+    ]
+   },
+   "actual_final_round": 0,
+   "allocation_consumed": {
+    "0": 125000000000000,
+    "1": 125000000000000,
+    "10": 125000000000000,
+    "11": 125000000000000,
+    "2": 125000000000000,
+    "3": 125000000000000,
+    "4": 125000000000000,
+    "5": 125000000000000,
+    "6": 125000000000000,
+    "7": 125000000000000,
+    "8": 125000000000000,
+    "9": 125000000000000
+   },
+   "appeal_bond_sender_refunded": 0,
+   "appeal_bonds_payout_total": 0,
+   "appeal_bonds_total": 0,
+   "appeal_charge_surplus_refunded": 0,
+   "appeal_funding_total": 0,
+   "appeal_profit_requested": 0,
+   "appeal_profit_spent": 0,
+   "contributions": [
+    {
+     "amount": 2520835200010352,
+     "depositor": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "message": 1800000000000000,
+     "overlay": 1552,
+     "primary": 720835200008800
+    }
+   ],
+   "execution_budget_total": 720835200000000,
+   "execution_fee_consumed": 150174000000000,
+   "execution_fee_consumed_buckets": [
+    150174000000000
+   ],
+   "execution_fee_report": {
+    "chargeableExecution": {
+     "buckets": [
+      {
+       "consumed": 150174000000000,
+       "index": 0,
+       "name": "receipt",
+       "unit": "fee"
+      },
+      {
+       "consumed": 0,
+       "index": 1,
+       "name": "storage",
+       "unit": "fee"
+      }
+     ],
+     "executionBudgetExceeded": false,
+     "executionBudgetOverrun": 0,
+     "executionBudgetPerRound": 180208800000000,
+     "executionBudgetRemaining": 30034800000000,
+     "layout": "consensus-chargeable",
+     "receipt": 150174000000000,
+     "storage": 0,
+     "totalExecution": 150174000000000,
+     "totalWithMessage": 150174000000000
+    },
+    "executionMetering": {
+     "chargeableExecutionFee": 150174000000000,
+     "genvmDeltaFromChargeable": -150174000000000,
+     "genvmReportedExecution": 0
+    },
+    "genvmBuckets": {
+     "buckets": [
+      {
+       "consumed": 0,
+       "index": 0,
+       "name": "execution",
+       "unit": "fee"
+      },
+      {
+       "consumed": 0,
+       "index": 1,
+       "name": "message",
+       "unit": "fee"
+      },
+      {
+       "consumed": 0,
+       "index": 2,
+       "name": "nondeterministicOutputBytes",
+       "unit": "bytes"
+      },
+      {
+       "consumed": 0,
+       "index": 3,
+       "name": "submittedMessageBytes",
+       "unit": "bytes"
+      },
+      {
+       "consumed": 0,
+       "index": 4,
+       "name": "submittedMessageCount",
+       "unit": "count"
+      }
+     ],
+     "execution": 0,
+     "executionBudgetExceeded": false,
+     "executionBudgetOverrun": 0,
+     "executionBudgetPerRound": 180208800000000,
+     "executionBudgetRemaining": 180208800000000,
+     "layout": "genvm-v0.3",
+     "message": 0,
+     "nondeterministicOutputBytes": 0,
+     "submittedMessageBytes": 0,
+     "submittedMessageCount": 0,
+     "totalExecution": 0,
+     "totalWithMessage": 0
+    },
+    "historicalReceiptFees": {
+     "attempts": [
+      {
+       "attempt": 0,
+       "deterministicViolation": false,
+       "leaderTimeout": false,
+       "receiptFee": 150174000000000,
+       "receiptGasPrice": 250000000,
+       "round": 0
+      }
+     ],
+     "finalStorageFee": 0,
+     "receiptFeeTotal": 150174000000000,
+     "totalExecution": 150174000000000
+    },
+    "messageFees": {
+     "budget": 1800000000000000,
+     "declaredConsumed": 0,
+     "declaredRefunded": 300000000000000,
+     "externalReimbursed": 0,
+     "externalRemainder": 1500000000000000,
+     "externalReserved": 1500000000000000,
+     "externalSettled": 1500000000000000,
+     "genvmMeteredConsumed": 0,
+     "meteringDelta": 0,
+     "remaining": 0,
+     "totalConsumed": 1500000000000000
+    },
+    "messageReveal": {
+     "consensusAdditionalFee": 71546000000000,
+     "consensusAdditionalGas": 286184,
+     "estimatedGas": 318184,
+     "fee": 79546000000000,
+     "messageBytes": 5824,
+     "messageCount": 12,
+     "messages": [
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "1101793227588765598"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "1001898635791054364"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "1081631184385657687"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x17846bdbb4032aadf8db1211f7cc610afe74ff21",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "1205665318622106381"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "148708152436758001"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x471ec34a6637c6cd9cc94dd72330e2745bddba12",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "28230307881008206"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0xcaff018e63cdc84586f1b911a238f2789d816251",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "197569153891638648"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "48534389834461742"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0xe72d5e5200d4566dbe4935bb8023a345eb830e47",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "189255465411520769"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x1bbd365fcb0006adfca2dc990e9286935b9674d8",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "9551352531669812"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "39010953134171043"
+      },
+      {
+       "allocationSubtree": "0x",
+       "allocationSubtreeBytes": 0,
+       "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+       "dataBytes": 0,
+       "declaredBudget": 0,
+       "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+       "feeParamsBytes": 64,
+       "feeParamsDecoded": {
+        "gasLimit": 500000,
+        "maxGasPrice": 300000000
+       },
+       "messageFeeMode": "external",
+       "messageType": "External",
+       "onAcceptance": false,
+       "recipient": "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc",
+       "saltNonce": 0,
+       "useBalance": false,
+       "value": "48151858491187749"
+      }
+     ],
+     "studioFixedOverheadFee": 8000000000000,
+     "studioFixedOverheadGas": 32000
+    },
+    "proposalReceipt": {
+     "eqBlocksOutputsLength": 8,
+     "estimatedGas": 314512,
+     "fee": 78628000000000,
+     "receiptBytes": 1032
+    },
+    "receiptGasPrice": 250000000,
+    "totalEstimatedFee": 150174000000000,
+    "totalStudioMeteredFee": 78852000000000
+   },
+   "external_message_events": [
+    {
+     "allocationIndex": 0,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 0,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 1,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 125000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 2,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 250000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 3,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 375000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x17846bdbb4032aadf8db1211f7cc610afe74ff21",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 4,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 500000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 5,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 625000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x471ec34a6637c6cd9cc94dd72330e2745bddba12",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 6,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 750000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0xcaff018e63cdc84586f1b911a238f2789d816251",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 7,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 875000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 8,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 1000000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0xe72d5e5200d4566dbe4935bb8023a345eb830e47",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 9,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 1125000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x1bbd365fcb0006adfca2dc990e9286935b9674d8",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 10,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 1250000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    },
+    {
+     "allocationIndex": 11,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "executionRecorded": true,
+     "fundingOffset": 1375000000000000,
+     "fundingOwners": [
+      {
+       "amount": 125000000000000,
+       "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+      }
+     ],
+     "gasLimit": 500000,
+     "gasUsed": 0,
+     "lockedGasPrice": 250000000,
+     "recipient": "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc",
+     "reimbursement": 0,
+     "remainder": 125000000000000,
+     "reservation": 125000000000000
+    }
+   ],
+   "external_message_fee_payouts": [
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    },
+    {
+     "amount": 125000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "external-execution-remainder"
+    }
+   ],
+   "external_message_fee_reimbursed": 0,
+   "external_message_fee_remainder": 1500000000000000,
+   "external_message_fee_reserved": 1500000000000000,
+   "external_message_fee_settled": 1500000000000000,
+   "fee_refund_settlements": [
+    {
+     "amount": 570661200008100,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "primary-fifo"
+    },
+    {
+     "amount": 1429,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "overlay-fifo"
+    },
+    {
+     "amount": 300000000000000,
+     "recipient": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+     "source": "message-fifo"
+    }
+   ],
+   "fees_distribution": {
+    "appealRounds": 0,
+    "executionBudgetPerRound": 180208800000000,
+    "executionConsumed": 0,
+    "leaderTimeunitsAllocation": 100,
+    "maxPriceGenPerTimeUnit": 2,
+    "receiptFeeMaxGasPrice": 300000000,
+    "rotations": [
+     3
+    ],
+    "storageFeeMaxGasPrice": 300000000,
+    "totalMessageFees": 1800000000000000,
+    "validatorTimeunitsAllocation": 200
+   },
+   "funding_overlay_bps": 1500,
+   "genvm_fee_bucket_report": {
+    "buckets": [
+     {
+      "consumed": 0,
+      "index": 0,
+      "name": "execution",
+      "unit": "fee"
+     },
+     {
+      "consumed": 0,
+      "index": 1,
+      "name": "message",
+      "unit": "fee"
+     },
+     {
+      "consumed": 0,
+      "index": 2,
+      "name": "nondeterministicOutputBytes",
+      "unit": "bytes"
+     },
+     {
+      "consumed": 0,
+      "index": 3,
+      "name": "submittedMessageBytes",
+      "unit": "bytes"
+     },
+     {
+      "consumed": 0,
+      "index": 4,
+      "name": "submittedMessageCount",
+      "unit": "count"
+     }
+    ],
+    "execution": 0,
+    "executionBudgetExceeded": false,
+    "executionBudgetOverrun": 0,
+    "executionBudgetPerRound": 180208800000000,
+    "executionBudgetRemaining": 180208800000000,
+    "layout": "genvm-v0.3",
+    "message": 0,
+    "nondeterministicOutputBytes": 0,
+    "submittedMessageBytes": 0,
+    "submittedMessageCount": 0,
+    "totalExecution": 0,
+    "totalWithMessage": 0
+   },
+   "genvm_fee_consumed_buckets": {
+    "execution_data_gas": 0,
+    "message_fee": 0,
+    "nondet_outputs": 0,
+    "submitted_messages": 0,
+    "submitted_messages_count": 0
+   },
+   "genvm_message_fee_consumed": 0,
+   "historical_execution_attempts": [
+    {
+     "attempt": 0,
+     "deterministicViolation": false,
+     "leaderTimeout": false,
+     "receiptFee": 150174000000000,
+     "receiptGasPrice": 250000000,
+     "round": 0
+    }
+   ],
+   "locked_prices": {
+    "genPerTimeUnit": 1,
+    "receiptGasPrice": 250000000,
+    "storageUnitPrice": 250000000
+   },
+   "message_allocation_policy": "pinned",
+   "message_allocations": [
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x17846bdbb4032aadf8db1211f7cc610afe74ff21"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x471ec34a6637c6cd9cc94dd72330e2745bddba12"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0xcaff018e63cdc84586f1b911a238f2789d816251"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0xe72d5e5200d4566dbe4935bb8023a345eb830e47"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x1bbd365fcb0006adfca2dc990e9286935b9674d8"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467"
+    },
+    {
+     "budget": 150000000000000,
+     "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+     "messageType": 0,
+     "onAcceptance": false,
+     "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+     "recipient": "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc"
+    }
+   ],
+   "message_allocations_restricted": false,
+   "message_consumption_events": [
+    {
+     "consumed": 0,
+     "externalReimbursed": 0,
+     "internalConsumed": 0,
+     "remaining": 1800000000000000
+    },
+    {
+     "consumed": 1500000000000000,
+     "externalReimbursed": 0,
+     "externalRemainderSettled": 1500000000000000,
+     "internalConsumed": 0,
+     "remaining": 300000000000000
+    }
+   ],
+   "message_effect_delivered": {
+    "0x21d42833898b8650c6e30f289538e7d3af8eabe2f98a4a8d681fcee52d95091b": true,
+    "0x41f17fff01ac5ae28b67696b6da55954d2027ee5ca987932cab278361bcf5a97": true,
+    "0x4d5db47c9b6ceb5c7b00e487893c21a35d11260393c7c6c1b433fe768a4aa56e": true,
+    "0x61780ba98babca9be74bd6cddee92f1eb014ebe176616decf5404392cf9aa538": true,
+    "0x682221c1eeb63c3339e6b6f760ddc2de42449ff9ef6a7a330a51a3a53789f388": true,
+    "0x8e307d987dc9a39e22d40c858192748beada59e56853a2b6e674323faf9b8f4d": true,
+    "0x9464e2a2eb46d3348d6017366ee1184a8eac3e074dd4fbbe41337c61cd097e69": true,
+    "0xa9dfea4b73012dc3f9366f1c61eae7d32bd4ff5322d7a2d5b80af6a27007f21c": true,
+    "0xaaddfdbc30903b63d597d948279e4c277201865c9747467ab9232b9e08080cfe": true,
+    "0xd16730d2c77114d3f0da7ded3b24240248b68cdc1238cf3909e59cfa3dbb2077": true,
+    "0xec1d4394724e036c1f24ef1a134f3bde0382c26a58f17feac1dc77cf28839ad6": true,
+    "0xf983ab30a54ce88b452e9a6c93567a4d58593e800e21a75428376112eab7d8e5": true
+   },
+   "message_effect_descriptors": {
+    "0x21d42833898b8650c6e30f289538e7d3af8eabe2f98a4a8d681fcee52d95091b": "0xae73fd1c5599732f8462fb5db40c41f5d371ef7fb754cdda23708657f830f5af",
+    "0x41f17fff01ac5ae28b67696b6da55954d2027ee5ca987932cab278361bcf5a97": "0xb71ee3900fa4ecca69668b8a30a58ee94f51be37b2ec12db133b0aa4ff593b6f",
+    "0x4d5db47c9b6ceb5c7b00e487893c21a35d11260393c7c6c1b433fe768a4aa56e": "0x0c59cec865999236e0caa25be5e90dd41c664784f6ac75d51cfd2f2b8883f413",
+    "0x61780ba98babca9be74bd6cddee92f1eb014ebe176616decf5404392cf9aa538": "0xe9507d51fec343e5c04d58accffb56ee987aec4837eed787cf82f95d0b81d052",
+    "0x682221c1eeb63c3339e6b6f760ddc2de42449ff9ef6a7a330a51a3a53789f388": "0x7fab693c8a33f2dc6bcc3798237b682c965396062d374a638a3f427f953c7b5b",
+    "0x8e307d987dc9a39e22d40c858192748beada59e56853a2b6e674323faf9b8f4d": "0xbce5eaf656a8d005a692d891932bdecf2b7a1b186bee6e7bc71fc7be0012e815",
+    "0x9464e2a2eb46d3348d6017366ee1184a8eac3e074dd4fbbe41337c61cd097e69": "0x0fca7117b9bcab631ef37a3f39f51ddd990c1dcd74168b4098d979458351cd14",
+    "0xa9dfea4b73012dc3f9366f1c61eae7d32bd4ff5322d7a2d5b80af6a27007f21c": "0x8cb885a0024c12b5d316e052f048db68ef5d59547eb20dd5b81d81a3665d97f5",
+    "0xaaddfdbc30903b63d597d948279e4c277201865c9747467ab9232b9e08080cfe": "0x3ae8610778ffce234395f6ad2fb89146e64960a1d7c4de428e7f13ce3360a021",
+    "0xd16730d2c77114d3f0da7ded3b24240248b68cdc1238cf3909e59cfa3dbb2077": "0x438d0a6647e06b4afe8b543608a0d8a991a817b079790468f0a0b73bef32b257",
+    "0xec1d4394724e036c1f24ef1a134f3bde0382c26a58f17feac1dc77cf28839ad6": "0x0a98aeb78d5af7e31dce458fc2b5cf5638e4359a1632e551494c8a979c97946d",
+    "0xf983ab30a54ce88b452e9a6c93567a4d58593e800e21a75428376112eab7d8e5": "0xaa1762f836942a0064a13249e7d861ff916b52cd31661b5162b3aa8f486836c2"
+   },
+   "message_fee_budget": 1800000000000000,
+   "message_fee_consumed": 1500000000000000,
+   "message_fee_refunded": 300000000000000,
+   "message_fees_recorded_at_reveal": true,
+   "message_phase_emitted": {
+    "accepted": true,
+    "finalized": true
+   },
+   "message_value_effects": {
+    "0x21d42833898b8650c6e30f289538e7d3af8eabe2f98a4a8d681fcee52d95091b": {
+     "declaredBudget": 0,
+     "descriptor": "0xae73fd1c5599732f8462fb5db40c41f5d371ef7fb754cdda23708657f830f5af",
+     "include": true,
+     "phase": "finalized",
+     "value": "189255465411520769"
+    },
+    "0x41f17fff01ac5ae28b67696b6da55954d2027ee5ca987932cab278361bcf5a97": {
+     "declaredBudget": 0,
+     "descriptor": "0xb71ee3900fa4ecca69668b8a30a58ee94f51be37b2ec12db133b0aa4ff593b6f",
+     "include": true,
+     "phase": "finalized",
+     "value": "1001898635791054364"
+    },
+    "0x4d5db47c9b6ceb5c7b00e487893c21a35d11260393c7c6c1b433fe768a4aa56e": {
+     "declaredBudget": 0,
+     "descriptor": "0x0c59cec865999236e0caa25be5e90dd41c664784f6ac75d51cfd2f2b8883f413",
+     "include": true,
+     "phase": "finalized",
+     "value": "48151858491187749"
+    },
+    "0x61780ba98babca9be74bd6cddee92f1eb014ebe176616decf5404392cf9aa538": {
+     "declaredBudget": 0,
+     "descriptor": "0xe9507d51fec343e5c04d58accffb56ee987aec4837eed787cf82f95d0b81d052",
+     "include": true,
+     "phase": "finalized",
+     "value": "39010953134171043"
+    },
+    "0x682221c1eeb63c3339e6b6f760ddc2de42449ff9ef6a7a330a51a3a53789f388": {
+     "declaredBudget": 0,
+     "descriptor": "0x7fab693c8a33f2dc6bcc3798237b682c965396062d374a638a3f427f953c7b5b",
+     "include": true,
+     "phase": "finalized",
+     "value": "48534389834461742"
+    },
+    "0x8e307d987dc9a39e22d40c858192748beada59e56853a2b6e674323faf9b8f4d": {
+     "declaredBudget": 0,
+     "descriptor": "0xbce5eaf656a8d005a692d891932bdecf2b7a1b186bee6e7bc71fc7be0012e815",
+     "include": true,
+     "phase": "finalized",
+     "value": "1101793227588765598"
+    },
+    "0x9464e2a2eb46d3348d6017366ee1184a8eac3e074dd4fbbe41337c61cd097e69": {
+     "declaredBudget": 0,
+     "descriptor": "0x0fca7117b9bcab631ef37a3f39f51ddd990c1dcd74168b4098d979458351cd14",
+     "include": true,
+     "phase": "finalized",
+     "value": "1081631184385657687"
+    },
+    "0xa9dfea4b73012dc3f9366f1c61eae7d32bd4ff5322d7a2d5b80af6a27007f21c": {
+     "declaredBudget": 0,
+     "descriptor": "0x8cb885a0024c12b5d316e052f048db68ef5d59547eb20dd5b81d81a3665d97f5",
+     "include": true,
+     "phase": "finalized",
+     "value": "1205665318622106381"
+    },
+    "0xaaddfdbc30903b63d597d948279e4c277201865c9747467ab9232b9e08080cfe": {
+     "declaredBudget": 0,
+     "descriptor": "0x3ae8610778ffce234395f6ad2fb89146e64960a1d7c4de428e7f13ce3360a021",
+     "include": true,
+     "phase": "finalized",
+     "value": "28230307881008206"
+    },
+    "0xd16730d2c77114d3f0da7ded3b24240248b68cdc1238cf3909e59cfa3dbb2077": {
+     "declaredBudget": 0,
+     "descriptor": "0x438d0a6647e06b4afe8b543608a0d8a991a817b079790468f0a0b73bef32b257",
+     "include": true,
+     "phase": "finalized",
+     "value": "197569153891638648"
+    },
+    "0xec1d4394724e036c1f24ef1a134f3bde0382c26a58f17feac1dc77cf28839ad6": {
+     "declaredBudget": 0,
+     "descriptor": "0x0a98aeb78d5af7e31dce458fc2b5cf5638e4359a1632e551494c8a979c97946d",
+     "include": true,
+     "phase": "finalized",
+     "value": "9551352531669812"
+    },
+    "0xf983ab30a54ce88b452e9a6c93567a4d58593e800e21a75428376112eab7d8e5": {
+     "declaredBudget": 0,
+     "descriptor": "0xaa1762f836942a0064a13249e7d861ff916b52cd31661b5162b3aa8f486836c2",
+     "include": true,
+     "phase": "finalized",
+     "value": "148708152436758001"
+    }
+   },
+   "paid_fee_value": 2520835200010352,
+   "policy_snapshot": {
+    "bootloader_overhead": 60000,
+    "calldata_gas_per_byte": 16,
+    "default_external_gas_limit": 500000,
+    "enforce_v06_submission_config": 1,
+    "extra_exec_gas": 210000,
+    "fixed_message_reveal_gas": 100000,
+    "fixed_propose_receipt_gas": 210000,
+    "gas_per_changed_slot": 1000,
+    "gen_per_time_unit": 1,
+    "intrinsic_gas": 21000,
+    "max_allocated_messages": 20,
+    "max_allocation_tree_depth": 5,
+    "max_commit_timeunits": 600,
+    "max_eq_outputs_bytes": 0,
+    "max_messages_per_tx": 0,
+    "max_propose_timeunits": 600,
+    "max_submitted_messages_bytes": 0,
+    "min_commit_timeunits": 30,
+    "min_external_gas_limit": 0,
+    "min_propose_timeunits": 30,
+    "receipt_gas_price": 250000000,
+    "receipt_wrapper_bytes": 1024,
+    "storage_unit_price": 250000000,
+    "time_unit_overlay_bps": 1500
+   },
+   "primary_fee_budget": 720835200010352,
+   "primary_fee_refunded": 570661200009529,
+   "primary_fee_required": 720835200010352,
+   "primary_fee_spent": 150174000000823,
+   "recommended_fee_preset": {
+    "distribution": {
+     "appealRounds": 0,
+     "executionBudgetPerRound": 180208800000000,
+     "executionConsumed": 0,
+     "leaderTimeunitsAllocation": 100,
+     "maxPriceGenPerTimeUnit": 2,
+     "receiptFeeMaxGasPrice": 300000000,
+     "rotations": [
+      3
+     ],
+     "storageFeeMaxGasPrice": 300000000,
+     "totalMessageFees": 1800000000000000,
+     "validatorTimeunitsAllocation": 200
+    },
+    "feeValue": 2520835200010352,
+    "messageAllocations": [
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0xdf8605eed1ed848c987264cabdf65a67ea9c17f4"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x21e3c9b175949a2b4ed90fb5e155fd32247a3273"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x17846bdbb4032aadf8db1211f7cc610afe74ff21"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x471ec34a6637c6cd9cc94dd72330e2745bddba12"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0xcaff018e63cdc84586f1b911a238f2789d816251"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x129f2320e0a8ed31fdb6bff623df6558e6309a9b"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0xe72d5e5200d4566dbe4935bb8023a345eb830e47"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x1bbd365fcb0006adfca2dc990e9286935b9674d8"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467"
+     },
+     {
+      "budget": 150000000000000,
+      "callKey": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "feeParams": "0x000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a300",
+      "messageType": 0,
+      "onAcceptance": false,
+      "parentIndex": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "recipient": "0x8510aecdd7403ada6efeb2edb4857f2cd80509dc"
+     }
+    ],
+    "messageBudgetMode": "allocation-preserved",
+    "numOfInitialValidators": 5,
+    "observed": {
+     "declaredMessageFees": 0,
+     "executionFee": 150174000000000,
+     "externalMessageReserved": 1500000000000000,
+     "genvmExecutionRequired": 0,
+     "messageFeeBudget": 1500000000000000,
+     "totalEstimatedFee": 150174000000000,
+     "totalStudioMeteredFee": 78852000000000
+    },
+    "paddingBps": 12000,
+    "source": "simulation"
+   },
+   "refunds": [
+    {
+     "amount": 870661200009529,
+     "appealBond": 0,
+     "message": 300000000000000,
+     "primary": 570661200009529,
+     "reason": "finalized"
+    }
+   ],
+   "required_fee_value": 2520835200010352,
+   "selection_pool_addresses": [
+    "0x5e880d85a70de78ddef86236d57c42e73f560615",
+    "0xbe58b43df1d991e054f743cc5571dd7029f3b888",
+    "0x6dc61b906f74f44612c5545b0b79486133b3556d",
+    "0xe74a9088ad4d6dbf3c8cabcc0b91072d2a8c8afa",
+    "0xee46b9dc4c860149b1d140840284e5374854e746",
+    "0x23a15a452f19d1b616276fedc5b8b51d69082959",
+    "0x813890bc5bedeb4f5437570962379f04738f18cb",
+    "0x6fe9de3d0adc76d6416a13cd8107aae49a3cf98f",
+    "0x88e148da14d45c5a5dd2db25e776ebcbce0df539",
+    "0x725ab89db6a9dd886ba71bc5e63a01070c325be3",
+    "0xe358f855c96d8e7243836cf986eb037175b9467e",
+    "0x21e4f7ba6ec0fbf70c019fbc0f9a797c3ed1f969",
+    "0x240d2d7c8df220110c26cfffc532479319cca0dc",
+    "0x19a02f95418a6c76091cda37c4fc542ca82805c9",
+    "0x1b490819e040562a5fb40cd64b1c70d4419c38d1",
+    "0x5744305308d62592b7de585e1999c4ea51e03c29",
+    "0x534af64ffb6796bc69abf4c26c50788f1ffafe56",
+    "0x62718fbdf0509a398aa525c152d60c1f7a9d33d3",
+    "0x22eda431b7fbc1216bae3b077a78c973a8719c58",
+    "0x4eead269a60bb89c98a23c1bcd0bd101cafd90e0"
+   ],
+   "selection_pool_count": 20,
+   "sender": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+   "settlement_reason": "finalized",
+   "settlement_rounds": [
+    {
+     "outcome": "Accepted",
+     "rotations": 0,
+     "round": 0,
+     "rule": "normal",
+     "timeUnitAmount": 700
+    }
+   ],
+   "source": "submission",
+   "status": "settled",
+   "storage_fee_dust_refunded": 0,
+   "storage_fee_recipient_count": 5,
+   "time_unit_overlay_budget": 1552,
+   "time_unit_overlay_requested": 123,
+   "time_unit_overlay_settlement_bps": 1500,
+   "time_unit_overlay_spent": 123,
+   "top_ups": [
+    {
+     "amount": 2520835200010352,
+     "feesDistribution": {
+      "appealRounds": 0,
+      "executionBudgetPerRound": 180208800000000,
+      "executionConsumed": 0,
+      "leaderTimeunitsAllocation": 100,
+      "maxPriceGenPerTimeUnit": 2,
+      "receiptFeeMaxGasPrice": 300000000,
+      "rotations": [
+       3
+      ],
+      "storageFeeMaxGasPrice": 300000000,
+      "totalMessageFees": 1800000000000000,
+      "validatorTimeunitsAllocation": 200
+     },
+     "messageFees": 1800000000000000,
+     "primaryAmount": 720835200010352,
+     "sender": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87"
+    }
+   ],
+   "total_refunded": 870661200009529,
+   "untracked_contributions": 0,
+   "user_value": 0,
+   "version": 2
+  },
+  "fee_value": 2520835200010352,
+  "fees_distribution": {
+   "appealRounds": 0,
+   "executionBudgetPerRound": 180208800000000,
+   "executionConsumed": 0,
+   "leaderTimeunitsAllocation": 100,
+   "maxPriceGenPerTimeUnit": 2,
+   "receiptFeeMaxGasPrice": 300000000,
+   "rotations": [
+    3
+   ],
+   "storageFeeMaxGasPrice": 300000000,
+   "totalMessageFees": 1800000000000000,
+   "validatorTimeunitsAllocation": 200
+  },
+  "message_allocations_count": 12,
+  "salt_nonce": 0,
+  "user_value": 0,
+  "valid_until": 1796519629
+ },
+ "execution_mode": "NORMAL",
+ "fees": {
+  "consumed": {
+   "executionConsumed": "150174000000000",
+   "leaderTimeunitsUsed": "1",
+   "messageFeesBudgetTotal": "1800000000000000",
+   "messageFeesConsumed": "1500000000000000",
+   "perRound": [
+    {
+     "consensusRound": "Accepted",
+     "leaderTimeunits": "1",
+     "maxValidatorTimeunits": "1",
+     "round": 0,
+     "validatorTimeunits": "3"
+    }
+   ],
+   "storageFeeUsed": "0",
+   "validatorTimeunitsUsed": "3"
+  },
+  "deposit": "2520835200010352",
+  "distribution": {
+   "appealRounds": "0",
+   "executionBudgetPerRound": "180208800000000",
+   "leaderTimeunitsAllocation": "100",
+   "maxPriceGenPerTimeUnit": "2",
+   "receiptFeeMaxGasPrice": "300000000",
+   "rotations": [
+    "3"
+   ],
+   "storageFeeMaxGasPrice": "300000000",
+   "totalMessageFees": "1800000000000000",
+   "validatorTimeunitsAllocation": "200"
+  },
+  "locked": {
+   "genPerTimeUnit": "1",
+   "receiptGasPrice": "250000000",
+   "storageUnitPrice": "250000000"
+  },
+  "userValue": "0"
+ },
+ "from_address": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+ "gaslimit": 5,
+ "hash": "0x93e2d48fbde409560c2c397419743716a1294cff22c3b9cf72fc7fa837f26789",
+ "last_leader": "0x6DC61b906F74F44612c5545b0b79486133B3556d",
+ "last_round": {
+  "appeal_bond": "0",
+  "leader_index": "0",
+  "result": 1,
+  "rotations_left": "3",
+  "round": "0",
+  "round_validators": [
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539"
+  ],
+  "validator_votes": [
+   1,
+   3,
+   3,
+   1,
+   1
+  ],
+  "validator_votes_hash": [
+   "0xf37bb86bac70e6dfe2d01dc99d50049d31004a5aeb2441455067708d5b7fa130",
+   "0xefce2c56a4663b1898237be7057f402a96200879c79175879e436d80ae91ca12",
+   "0x19264876d3417154d67fdab00b6dd14f290a49d789c0d52ba0cdb54055e3a5ec",
+   "0x94abd3860813b2939088e6cb9c39c0da46290329dcfddfdf57606ceaff826e2b",
+   "0x5f60329a07e7f9228ca83ee315526a8ec8132a2f8b48e0004b77d077bf231197"
+  ],
+  "validator_votes_name": [
+   "AGREE",
+   "IDLE",
+   "IDLE",
+   "AGREE",
+   "AGREE"
+  ],
+  "votes_committed": "5",
+  "votes_revealed": "5"
+ },
+ "leader_only": false,
+ "lifecycle": {
+  "outcome": "accepted",
+  "state": "finalized"
+ },
+ "messages": [
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0xdf8605EeD1Ed848c987264CAbDF65a67ea9C17F4",
+   "value": "1101793227588765598"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x21e3C9b175949A2b4ed90fb5e155Fd32247A3273",
+   "value": "1001898635791054364"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x8b1adBa3ccfA2757D4823aBf1F153Cb367B9eE64",
+   "value": "1081631184385657687"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x17846BDBB4032aAdF8db1211f7Cc610afE74Ff21",
+   "value": "1205665318622106381"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x42DBd3047393f48feA31261ff7cBc7E9D81Ede9b",
+   "value": "148708152436758001"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x471ec34a6637c6Cd9cC94dD72330e2745BDdBa12",
+   "value": "28230307881008206"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0xcaFf018e63cDC84586F1b911A238f2789D816251",
+   "value": "197569153891638648"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x129f2320E0A8ED31FDB6bFf623dF6558e6309A9B",
+   "value": "48534389834461742"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0xE72d5e5200d4566Dbe4935bb8023a345eb830E47",
+   "value": "189255465411520769"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x1BBd365fCB0006ADFca2dC990e9286935b9674D8",
+   "value": "9551352531669812"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x4eF6501E3aeB2c3a7eBFfadd833b819D6982C467",
+   "value": "39010953134171043"
+  },
+  {
+   "data": "",
+   "messageType": "0",
+   "onAcceptance": false,
+   "recipient": "0x8510AeCDd7403ADa6EFeb2eDb4857F2CD80509DC",
+   "value": "48151858491187749"
+  }
+ ],
+ "nonce": 5,
+ "num_of_rounds": "0",
+ "origin_address": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+ "recipient": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC",
+ "result": 1,
+ "result_name": "MAJORITY_AGREE",
+ "sender": "0xB8C78F49068dc1eE40f72b6cBB802bbB783f1f87",
+ "sim_config": {
+  "signed_rollup_transaction": "0xf9143005808307a12094b7278a61aa25c888815afc32ad3cc52ff24fe5758708f4afaea24870b913c435a251fb0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000b8c78f49068dc1ee40f72b6cbb802bbb783f1f870000000000000000000000006deaac654edbbf3a5ef4a257c39c2087a8b8b1bc00000000000000000000000000000000000000000000000000000000000000050000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000006b14b6cd00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002c00000000000000000000000000000000000000000000000000000000000000300000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000000c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a3e62182680000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006651728988000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000011e1a3000000000000000000000000000000000000000000000000000000000011e1a300000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000013d290160034736574746c6504617267730d098000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000002c000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000540000000000000000000000000000000000000000000000000000000000000068000000000000000000000000000000000000000000000000000000000000007c000000000000000000000000000000000000000000000000000000000000009000000000000000000000000000000000000000000000000000000000000000a400000000000000000000000000000000000000000000000000000000000000b800000000000000000000000000000000000000000000000000000000000000cc00000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000000f4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000df8605eed1ed848c987264cabdf65a67ea9c17f400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000021e3c9b175949a2b4ed90fb5e155fd32247a327300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000008b1adba3ccfa2757d4823abf1f153cb367b9ee6400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000017846bdbb4032aadf8db1211f7cc610afe74ff2100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000042dbd3047393f48fea31261ff7cbc7e9d81ede9b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000471ec34a6637c6cd9cc94dd72330e2745bddba1200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000caff018e63cdc84586f1b911a238f2789d81625100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000129f2320e0a8ed31fdb6bff623df6558e6309a9b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000e72d5e5200d4566dbe4935bb8023a345eb830e4700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000001bbd365fcb0006adfca2dc990e9286935b9674d800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000004ef6501e3aeb2c3a7ebffadd833b819d6982c46700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000008510aecdd7403ada6efeb2edb4857f2cd80509dc00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000886c98b7600000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000007a1200000000000000000000000000000000000000000000000000000000011e1a3008301e481a0539a3829866c9862e31eb6d5e8feb81f256dfa7cb1772305839950ec24591107a025c4a851426d703854b353e886de165a4da11609c3ff556874ec86809fdbbcbf"
+ },
+ "to_address": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC",
+ "triggered_on": null,
+ "txExecutionResult": 1,
+ "txExecutionResultName": "FINISHED_WITH_RETURN",
+ "tx_id": "0x93e2d48fbde409560c2c397419743716a1294cff22c3b9cf72fc7fa837f26789",
+ "type": 2,
+ "value": 0,
+ "value_credited": false
+}

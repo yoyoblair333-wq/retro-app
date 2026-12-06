@@ -100,14 +100,17 @@
   ]
  },
  "network_appeal_leg_1": {
+  "result_name": null,
   "tx": "0xrehearsal-appeal"
  },
  "settle": {
   "control.settle": {
+   "external_messages": null,
    "result_name": "MAJORITY_AGREE",
    "returned": "[143326179551417057, 143326179551417055, 13347640897165888]"
   },
   "study.settle": {
+   "external_messages": null,
    "result_name": "MAJORITY_AGREE",
    "returned": "[1665495453173938917, 1057083912476326836, 287691534607861174, 1303857334076836118, 66861588283971871, 22097523167908532, 205670100358860602, 135990067542686692, 259022189292776131, 18078364305685417, 65986969799901441, 12164962913246269]"
   }

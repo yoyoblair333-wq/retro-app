@@ -1,0 +1,505 @@
+{
+ "activator": "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa",
+ "appeal_validators_timeout": false,
+ "consensus_data": {
+  "leader_receipt": [
+   {
+    "calldata": {
+     "readable": "{\"\":\"nominate_many\",\"args\":[1,[\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx\"],[\"0xdf8605eed1ed848c987264cabdf65a67ea9c17f4\",\"0x21e3c9b175949a2b4ed90fb5e155fd32247a3273\",\"0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64\",\"0x17846bdbb4032aadf8db1211f7cc610afe74ff21\",\"0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b\",\"0x471ec34a6637c6cd9cc94dd72330e2745bddba12\",\"0xcaff018e63cdc84586f1b911a238f2789d816251\",\"0x129f2320e0a8ed31fdb6bff623df6558e6309a9b\",\"0xe72d5e5200d4566dbe4935bb8023a345eb830e47\",\"0x1bbd365fcb0006adfca2dc990e9286935b9674d8\",\"0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467\",\"0x8510aecdd7403ada6efeb2edb4857f2cd80509dc\"]]}"
+    },
+    "eq_outputs": {},
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "fee_policy_snapshot": {
+      "bootloader_overhead": 60000,
+      "calldata_gas_per_byte": 16,
+      "default_external_gas_limit": 500000,
+      "enforce_v06_submission_config": 1,
+      "extra_exec_gas": 210000,
+      "fixed_message_reveal_gas": 100000,
+      "fixed_propose_receipt_gas": 210000,
+      "gas_per_changed_slot": 1000,
+      "gen_per_time_unit": 1,
+      "intrinsic_gas": 21000,
+      "max_allocated_messages": 20,
+      "max_allocation_tree_depth": 5,
+      "max_commit_timeunits": 600,
+      "max_eq_outputs_bytes": 0,
+      "max_messages_per_tx": 0,
+      "max_propose_timeunits": 600,
+      "max_submitted_messages_bytes": 0,
+      "min_commit_timeunits": 30,
+      "min_external_gas_limit": 0,
+      "min_propose_timeunits": 30,
+      "receipt_gas_price": 250000000,
+      "receipt_wrapper_bytes": 1024,
+      "storage_unit_price": 250000000,
+      "time_unit_overlay_bps": 1500
+     },
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "leader",
+    "result": {
+     "payload": {
+      "readable": "11"
+     },
+     "status": "return"
+    },
+    "vote": null
+   },
+   {
+    "calldata": {
+     "readable": "{\"\":\"nominate_many\",\"args\":[1,[\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx\"],[\"0xdf8605eed1ed848c987264cabdf65a67ea9c17f4\",\"0x21e3c9b175949a2b4ed90fb5e155fd32247a3273\",\"0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64\",\"0x17846bdbb4032aadf8db1211f7cc610afe74ff21\",\"0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b\",\"0x471ec34a6637c6cd9cc94dd72330e2745bddba12\",\"0xcaff018e63cdc84586f1b911a238f2789d816251\",\"0x129f2320e0a8ed31fdb6bff623df6558e6309a9b\",\"0xe72d5e5200d4566dbe4935bb8023a345eb830e47\",\"0x1bbd365fcb0006adfca2dc990e9286935b9674d8\",\"0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467\",\"0x8510aecdd7403ada6efeb2edb4857f2cd80509dc\"]]}"
+    },
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "result": {
+     "payload": {
+      "readable": "11"
+     },
+     "status": "return"
+    },
+    "vote": "agree"
+   }
+  ],
+  "validators": [
+   {
+    "execution_result": "ERROR",
+    "genvm_result": {
+     "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED",
+     "raw_error": {
+      "causes": [
+       "VALIDATOR_QUORUM_REACHED"
+      ],
+      "fatal": false
+     },
+     "stderr": "Validator execution cancelled after quorum",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "idle"
+   },
+   {
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "agree"
+   },
+   {
+    "execution_result": "ERROR",
+    "genvm_result": {
+     "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED",
+     "raw_error": {
+      "causes": [
+       "VALIDATOR_QUORUM_REACHED"
+      ],
+      "fatal": false
+     },
+     "stderr": "Validator execution cancelled after quorum",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "idle"
+   },
+   {
+    "execution_result": "SUCCESS",
+    "genvm_result": {
+     "data_fee_bucket_totals": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "data_fees_consumed": {
+      "execution_data_gas": 0,
+      "message_fee": 0,
+      "nondet_outputs": 0,
+      "submitted_messages": 0,
+      "submitted_messages_count": 0
+     },
+     "data_fees_remaining": {
+      "execution_data_gas": "25000000000000000",
+      "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "submitted_messages_count": 20
+     },
+     "error_code": null,
+     "error_description": null,
+     "raw_error": null,
+     "stderr": "",
+     "stdout": ""
+    },
+    "mode": "validator",
+    "vote": "agree"
+   }
+  ],
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  }
+ },
+ "created_at": "2026-12-05T23:38:36.043582+00:00",
+ "data": {
+  "calldata": {
+   "readable": "{\"\":\"nominate_many\",\"args\":[1,[\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/first-intelligent-contract.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/testing.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/value-transfers.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/examples/llm-hello-world.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/developers/intelligent-contracts/features/random.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a171ba9e26f3210f72cc38c4e4e29db06c4fd519/pages/understand-genlayer-protocol/core-concepts/optimistic-democracy/unstaking.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5a87a112900d92b4e35f1b2927cd60c0ff9c2b6d/pages/developers/staking-guide.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/5934368499bfa5dcffbf00afdf219de656bfbf1f/pages/developers/intelligent-contracts/types/dataclasses.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b20fbc25dd9d114694de274361603cb285f1e033/pages/api-references/genlayer-node/gen/gen_estimateGas.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/470c323ec7b5654fa2b10230b9979d4e07c6b0fd/content/validators/changelog/v0.6.1.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/b4f18e68df7b4bb73f8c76607d6f72a4fdb86e19/pages/validators/system-requirements.mdx\",\"https://raw.githubusercontent.com/genlayerlabs/genlayer-docs/a7a793142d4d4f3061a404712da42f54aa3c819d/pages/partners/comput3.mdx\"],[\"0xdf8605eed1ed848c987264cabdf65a67ea9c17f4\",\"0x21e3c9b175949a2b4ed90fb5e155fd32247a3273\",\"0x8b1adba3ccfa2757d4823abf1f153cb367b9ee64\",\"0x17846bdbb4032aadf8db1211f7cc610afe74ff21\",\"0x42dbd3047393f48fea31261ff7cbc7e9d81ede9b\",\"0x471ec34a6637c6cd9cc94dd72330e2745bddba12\",\"0xcaff018e63cdc84586f1b911a238f2789d816251\",\"0x129f2320e0a8ed31fdb6bff623df6558e6309a9b\",\"0xe72d5e5200d4566dbe4935bb8023a345eb830e47\",\"0x1bbd365fcb0006adfca2dc990e9286935b9674d8\",\"0x4ef6501e3aeb2c3a7ebffadd833b819d6982c467\",\"0x8510aecdd7403ada6efeb2edb4857f2cd80509dc\"]]}"
+  },
+  "fee_accounting": {
+   "activation_prices_locked": true,
+   "active_message_generation": {
+    "acceptanceDispatchRequired": true,
+    "acceptanceDispatched": true
+   },
+   "appeal_bond_sender_refunded": 0,
+   "appeal_bonds_payout_total": 0,
+   "appeal_bonds_total": 0,
+   "appeal_charge_surplus_refunded": 0,
+   "appeal_funding_total": 0,
+   "contributions": [
+    {
+     "amount": "100000000000010352",
+     "depositor": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+     "message": 0,
+     "overlay": 1552,
+     "primary": "100000000000008800"
+    }
+   ],
+   "execution_budget_total": "100000000000000000",
+   "execution_fee_consumed": 0,
+   "external_message_fee_reimbursed": 0,
+   "external_message_fee_remainder": 0,
+   "external_message_fee_reserved": 0,
+   "external_message_fee_settled": 0,
+   "fees_distribution": {
+    "appealRounds": 0,
+    "executionBudgetPerRound": "25000000000000000",
+    "executionConsumed": 0,
+    "leaderTimeunitsAllocation": 100,
+    "maxPriceGenPerTimeUnit": 2,
+    "receiptFeeMaxGasPrice": 300000000,
+    "rotations": [
+     3
+    ],
+    "storageFeeMaxGasPrice": 300000000,
+    "totalMessageFees": 0,
+    "validatorTimeunitsAllocation": 200
+   },
+   "funding_overlay_bps": 1500,
+   "genvm_message_fee_consumed": 0,
+   "locked_prices": {
+    "genPerTimeUnit": 1,
+    "receiptGasPrice": 250000000,
+    "storageUnitPrice": 250000000
+   },
+   "message_allocation_policy": "open",
+   "message_allocations_restricted": false,
+   "message_consumption_events": [
+    {
+     "consumed": 0,
+     "externalReimbursed": 0,
+     "internalConsumed": 0,
+     "remaining": 0
+    }
+   ],
+   "message_fee_budget": 0,
+   "message_fee_consumed": 0,
+   "message_fee_refunded": 0,
+   "message_fees_recorded_at_reveal": true,
+   "message_phase_emitted": {
+    "accepted": true
+   },
+   "paid_fee_value": "100000000000010352",
+   "policy_snapshot": {
+    "bootloader_overhead": 60000,
+    "calldata_gas_per_byte": 16,
+    "default_external_gas_limit": 500000,
+    "enforce_v06_submission_config": 1,
+    "extra_exec_gas": 210000,
+    "fixed_message_reveal_gas": 100000,
+    "fixed_propose_receipt_gas": 210000,
+    "gas_per_changed_slot": 1000,
+    "gen_per_time_unit": 1,
+    "intrinsic_gas": 21000,
+    "max_allocated_messages": 20,
+    "max_allocation_tree_depth": 5,
+    "max_commit_timeunits": 600,
+    "max_eq_outputs_bytes": 0,
+    "max_messages_per_tx": 0,
+    "max_propose_timeunits": 600,
+    "max_submitted_messages_bytes": 0,
+    "min_commit_timeunits": 30,
+    "min_external_gas_limit": 0,
+    "min_propose_timeunits": 30,
+    "receipt_gas_price": 250000000,
+    "receipt_wrapper_bytes": 1024,
+    "storage_unit_price": 250000000,
+    "time_unit_overlay_bps": 1500
+   },
+   "primary_fee_budget": "100000000000010352",
+   "primary_fee_refunded": 0,
+   "primary_fee_required": "100000000000010352",
+   "primary_fee_spent": 0,
+   "required_fee_value": "100000000000010352",
+   "selection_pool_addresses": [
+    "0x5e880d85a70de78ddef86236d57c42e73f560615",
+    "0xbe58b43df1d991e054f743cc5571dd7029f3b888",
+    "0x6dc61b906f74f44612c5545b0b79486133b3556d",
+    "0xe74a9088ad4d6dbf3c8cabcc0b91072d2a8c8afa",
+    "0xee46b9dc4c860149b1d140840284e5374854e746",
+    "0x23a15a452f19d1b616276fedc5b8b51d69082959",
+    "0x813890bc5bedeb4f5437570962379f04738f18cb",
+    "0x6fe9de3d0adc76d6416a13cd8107aae49a3cf98f",
+    "0x88e148da14d45c5a5dd2db25e776ebcbce0df539",
+    "0x725ab89db6a9dd886ba71bc5e63a01070c325be3",
+    "0xe358f855c96d8e7243836cf986eb037175b9467e",
+    "0x21e4f7ba6ec0fbf70c019fbc0f9a797c3ed1f969",
+    "0x240d2d7c8df220110c26cfffc532479319cca0dc",
+    "0x19a02f95418a6c76091cda37c4fc542ca82805c9",
+    "0x1b490819e040562a5fb40cd64b1c70d4419c38d1",
+    "0x5744305308d62592b7de585e1999c4ea51e03c29",
+    "0x534af64ffb6796bc69abf4c26c50788f1ffafe56",
+    "0x62718fbdf0509a398aa525c152d60c1f7a9d33d3",
+    "0x22eda431b7fbc1216bae3b077a78c973a8719c58",
+    "0x4eead269a60bb89c98a23c1bcd0bd101cafd90e0"
+   ],
+   "selection_pool_count": 20,
+   "sender": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+   "source": "submission",
+   "status": "active",
+   "time_unit_overlay_budget": 1552,
+   "top_ups": [
+    {
+     "amount": "100000000000010352",
+     "feesDistribution": {
+      "appealRounds": 0,
+      "executionBudgetPerRound": "25000000000000000",
+      "executionConsumed": 0,
+      "leaderTimeunitsAllocation": 100,
+      "maxPriceGenPerTimeUnit": 2,
+      "receiptFeeMaxGasPrice": 300000000,
+      "rotations": [
+       3
+      ],
+      "storageFeeMaxGasPrice": 300000000,
+      "totalMessageFees": 0,
+      "validatorTimeunitsAllocation": 200
+     },
+     "messageFees": 0,
+     "primaryAmount": "100000000000010352",
+     "sender": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B"
+    }
+   ],
+   "total_refunded": 0,
+   "untracked_contributions": 0,
+   "user_value": 0,
+   "version": 2
+  },
+  "fee_value": "100000000000010352",
+  "fees_distribution": {
+   "appealRounds": 0,
+   "executionBudgetPerRound": "25000000000000000",
+   "executionConsumed": 0,
+   "leaderTimeunitsAllocation": 100,
+   "maxPriceGenPerTimeUnit": 2,
+   "receiptFeeMaxGasPrice": 300000000,
+   "rotations": [
+    3
+   ],
+   "storageFeeMaxGasPrice": 300000000,
+   "totalMessageFees": 0,
+   "validatorTimeunitsAllocation": 200
+  },
+  "message_allocations_count": 0,
+  "salt_nonce": 0,
+  "user_value": 0,
+  "valid_until": 1796517515
+ },
+ "execution_mode": "NORMAL",
+ "fees": {
+  "consumed": {
+   "executionConsumed": "0",
+   "leaderTimeunitsUsed": "1",
+   "messageFeesBudgetTotal": "0",
+   "messageFeesConsumed": "0",
+   "perRound": [
+    {
+     "consensusRound": "Accepted",
+     "leaderTimeunits": "1",
+     "maxValidatorTimeunits": "1",
+     "round": 0,
+     "validatorTimeunits": "3"
+    }
+   ],
+   "storageFeeUsed": "0",
+   "validatorTimeunitsUsed": "3"
+  },
+  "deposit": "100000000000010352",
+  "distribution": {
+   "appealRounds": "0",
+   "executionBudgetPerRound": "25000000000000000",
+   "leaderTimeunitsAllocation": "100",
+   "maxPriceGenPerTimeUnit": "2",
+   "receiptFeeMaxGasPrice": "300000000",
+   "rotations": [
+    "3"
+   ],
+   "storageFeeMaxGasPrice": "300000000",
+   "totalMessageFees": "0",
+   "validatorTimeunitsAllocation": "200"
+  },
+  "locked": {
+   "genPerTimeUnit": "1",
+   "receiptGasPrice": "250000000",
+   "storageUnitPrice": "250000000"
+  },
+  "userValue": "0"
+ },
+ "from_address": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+ "gaslimit": 0,
+ "hash": "0xb39693e3788330bc08754a32c4e2d328b2eca8ebe0645434ca1b99e945bbd6e9",
+ "last_leader": "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa",
+ "last_round": {
+  "appeal_bond": "0",
+  "leader_index": "0",
+  "result": 1,
+  "rotations_left": "3",
+  "round": "0",
+  "round_validators": [
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3",
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e"
+  ],
+  "validator_votes": [
+   1,
+   3,
+   1,
+   3,
+   1
+  ],
+  "validator_votes_hash": [
+   "0xbb233ab9386f4fcac3faa3170ad9f6ac0c95468d5b37f28fd2b1bb7dbacc76bd",
+   "0x236f037de196aa8a5b835625f888fc0d46ff7b2654a1e3086ab3111e65b0f7a5",
+   "0xcb4d538025dd5052127d607be43c220c4edc5127f31f1381b6944cf7b740ce07",
+   "0xb50b566fb27fa8ac395c3b132dc2e86715f84c5f6c544e938ae3f2644bdd3342",
+   "0x4fc1914832818513690571fc1de09f8f4cf844b3f83c72cc7f53c08d5a642e79"
+  ],
+  "validator_votes_name": [
+   "AGREE",
+   "IDLE",
+   "AGREE",
+   "IDLE",
+   "AGREE"
+  ],
+  "votes_committed": "5",
+  "votes_revealed": "5"
+ },
+ "leader_only": false,
+ "lifecycle": {
+  "outcome": "accepted",
+  "state": "decided"
+ },
+ "nonce": 0,
+ "num_of_rounds": "0",
+ "origin_address": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+ "recipient": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC",
+ "result": 1,
+ "result_name": "MAJORITY_AGREE",
+ "sender": "0xBD6A7906BFb7174bf23D746c3962f47891956a9B",
+ "sim_config": {
+  "signed_rollup_transaction": "0xf90d3180808307a12094b7278a61aa25c888815afc32ad3cc52ff24fe57588016345785d8a2870b90cc435a251fb0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000bd6a7906bfb7174bf23d746c3962f47891956a9b0000000000000000000000006deaac654edbbf3a5ef4a257c39c2087a8b8b1bc00000000000000000000000000000000000000000000000000000000000000050000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000006b14ae8b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002c00000000000000000000000000000000000000000000000000000000000000c80000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000000c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000058d15e1762800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000011e1a3000000000000000000000000000000000000000000000000000000000011e1a30000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000000000099bf90998b9099416006c6e6f6d696e6174655f6d616e7904617267731d0965dc0a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f66697273742d696e74656c6c6967656e742d636f6e74726163742e6d6478c40968747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f74657374696e672e6d6478cc0a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f66656174757265732f76616c75652d7472616e73666572732e6d6478cc0a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f6578616d706c65732f6c6c6d2d68656c6c6f2d776f726c642e6d6478840a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f66656174757265732f72616e646f6d2e6d6478cc0b68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613137316261396532366633323130663732636333386334653465323964623036633466643531392f70616765732f756e6465727374616e642d67656e6c617965722d70726f746f636f6c2f636f72652d636f6e63657074732f6f7074696d69737469632d64656d6f63726163792f756e7374616b696e672e6d6478c40868747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f356138376131313239303064393262346533356631623239323763643630633066663963326236642f70616765732f646576656c6f706572732f7374616b696e672d67756964652e6d6478940a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f353933343336383439396266613564636666626630306166646632313964653635366266626631662f70616765732f646576656c6f706572732f696e74656c6c6967656e742d636f6e7472616374732f74797065732f64617461636c61737365732e6d6478840a68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f623230666263323564643964313134363934646532373433363136303363623238356631653033332f70616765732f6170692d7265666572656e6365732f67656e6c617965722d6e6f64652f67656e2f67656e5f657374696d6174654761732e6d6478ec0868747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f343730633332336563376235363534666132623130323330623939373964346530376336623066642f636f6e74656e742f76616c696461746f72732f6368616e67656c6f672f76302e362e312e6d6478f40868747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f623466313865363864663762346262373366386337363630376436663732613466646238366531392f70616765732f76616c696461746f72732f73797374656d2d726571756972656d656e74732e6d6478840868747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f67656e6c617965726c6162732f67656e6c617965722d646f63732f613761373933313432643464346633303631613430343731326461343266353461613363383139642f70616765732f706172746e6572732f636f6d707574332e6d647865d402307864663836303565656431656438343863393837323634636162646636356136376561396331376634d402307832316533633962313735393439613262346564393066623565313535666433323234376133323733d402307838623161646261336363666132373537643438323361626631663135336362333637623965653634d402307831373834366264626234303332616164663864623132313166376363363130616665373466663231d402307834326462643330343733393366343866656133313236316666376362633765396438316564653962d402307834373165633334613636333763366364396363393464643732333330653237343562646462613132d402307863616666303138653633636463383435383666316239313161323338663237383964383136323531d402307831323966323332306530613865643331666462366266663632336466363535386536333039613962d402307865373264356535323030643435363664626534393335626238303233613334356562383330653437d402307831626264333635666362303030366164666361326463393930653932383639333562393637346438d402307834656636353031653361656232633361376562666661646438333362383139643639383263343637d40230783835313061656364643734303361646136656665623265646234383537663263643830353039646380000000000000000000000000000000000000000000000000000000000000000000000000008301e482a0a54434bd370c57a23a9f1b1be51c6e3eb6afc263994db14fdf6e3df87884cb0fa065ea230b267d10c08ac5f62c495f8e4b133d24eddff95f8ec1bc120b06f59600"
+ },
+ "to_address": "0x6DEaac654edbBf3a5ef4A257C39C2087a8b8b1bC",
+ "triggered_on": null,
+ "txExecutionResult": 1,
+ "txExecutionResultName": "FINISHED_WITH_RETURN",
+ "tx_id": "0xb39693e3788330bc08754a32c4e2d328b2eca8ebe0645434ca1b99e945bbd6e9",
+ "type": 2,
+ "value": 0,
+ "value_credited": false
+}
